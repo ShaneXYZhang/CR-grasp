@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ===================================================================
+       Before publishing, search this file for "TODO" and fill in:
+         1. the author list and affiliations (hero, BibTeX, meta tags)
+         2. the arXiv ID (Paper and arXiv buttons, BibTeX, citation_pdf_url)
+         3. YOUR_GITHUB_USERNAME in the absolute URLs below (og:url, og:image)
+       =================================================================== -->
+
+  <!-- Primary Meta Tags -->
+  <meta name="title" content="CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement">
+  <meta name="description" content="CR-Grasp refines dexterous grasps in a closed loop from binary contact feedback, raising success rates by 34.7 to 39.3 points across three grasp planners.">
+  <meta name="keywords" content="dexterous grasping, contact sensing, grasp refinement, differentiable optimization, binary contact sensors, force closure, LEAP Hand, Allegro Hand, robotic manipulation">
+  <!-- TODO: add the co-authors in paper order -->
+  <meta name="author" content="Xiangyu Zhang, Shan Luo">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="English">
+
+  <!-- Open Graph (link previews on social media and chat apps) -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="CR-Grasp">
+  <meta property="og:title" content="CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement">
+  <meta property="og:description" content="CR-Grasp refines dexterous grasps in a closed loop from binary contact feedback, raising success rates by 34.7 to 39.3 points across three grasp planners.">
+  <!-- TODO: replace YOUR_GITHUB_USERNAME (absolute URLs are required here) -->
+  <meta property="og:url" content="https://YOUR_GITHUB_USERNAME.github.io/CR-Grasp/">
+  <meta property="og:image" content="https://YOUR_GITHUB_USERNAME.github.io/CR-Grasp/static/images/social_preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="CR-Grasp refines an initial grasp with two contacts into a stable grasp with ten contacts">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement">
+  <meta name="twitter:description" content="CR-Grasp refines dexterous grasps in a closed loop from binary contact feedback, raising success rates by 34.7 to 39.3 points across three grasp planners.">
+  <meta name="twitter:image" content="https://YOUR_GITHUB_USERNAME.github.io/CR-Grasp/static/images/social_preview.png">
+  <meta name="twitter:image:alt" content="CR-Grasp refines an initial grasp with two contacts into a stable grasp with ten contacts">
+
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement">
+  <!-- TODO: one citation_author line per author, in paper order -->
+  <meta name="citation_author" content="Zhang, Xiangyu">
+  <meta name="citation_author" content="Luo, Shan">
+  <meta name="citation_publication_date" content="2026">
+  <!-- TODO: replace ARXIV_ID -->
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/ARXIV_ID">
+
+  <meta name="theme-color" content="#1e293b">
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://ajax.googleapis.com">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+
+  <title>CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement</title>
+
+  <!-- Favicon and app icons -->
+  <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">
+  <link rel="apple-touch-icon" href="static/images/apple-touch-icon.png">
+
+  <!-- Critical CSS -->
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+
+  <!-- Non-critical CSS -->
+  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  </noscript>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Scripts -->
+  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script defer src="static/js/bulma-carousel.min.js"></script>
+  <script defer src="static/js/bulma-slider.min.js"></script>
+  <script defer src="static/js/index.js"></script>
+
+  <!-- Structured data for search engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement",
+    "description": "CR-Grasp refines dexterous grasps in a closed loop from binary contact feedback, raising success rates by 34.7 to 39.3 points across three grasp planners.",
+    "author": [
+      {"@type": "Person", "name": "Xiangyu Zhang"},
+      {"@type": "Person", "name": "Shan Luo"}
+    ],
+    "datePublished": "2026",
+    "keywords": ["dexterous grasping", "contact sensing", "grasp refinement", "differentiable optimization"],
+    "isAccessibleForFree": true,
+    "url": "https://YOUR_GITHUB_USERNAME.github.io/CR-Grasp/",
+    "image": "https://YOUR_GITHUB_USERNAME.github.io/CR-Grasp/static/images/social_preview.png"
+  }
+  </script>
+
+  <!-- Page-specific styles (the template's own styles stay in static/css/index.css) -->
+  <style>
+    :root { --cr-accent: #e8741c; }
+    .publication-title { font-size: 2.6rem !important; }
+    .publication-affiliations { color: var(--text-secondary); margin-top: .4rem; }
+    .todo-text { background: #fff3bf; border-radius: 4px; padding: 0 .35em; }
+    .lead { font-size: 1.08rem; color: var(--text-primary); }
+    .video-frame { border-radius: var(--border-radius-lg); overflow: hidden; box-shadow: var(--shadow-lg); background: #000; }
+    .video-frame video { display: block; width: 100%; height: auto; }
+    .paper-figure img { display: block; width: 100%; height: auto; border-radius: var(--border-radius); box-shadow: var(--shadow-md); background: #fff; }
+    .figure-caption { font-size: .95rem; color: var(--text-secondary); margin-top: .75rem; line-height: 1.55; }
+    .highlight-box { background: #fff; border: 1px solid var(--border-color); border-radius: var(--border-radius-lg); padding: 1.25rem 1rem; height: 100%; box-shadow: var(--shadow-sm); text-align: center; }
+    .highlight-number { font-size: 1.9rem; font-weight: 800; color: var(--cr-accent); line-height: 1.15; }
+    .highlight-label { font-size: .95rem; color: var(--text-secondary); margin-top: .4rem; line-height: 1.45; }
+    .exp-card { background: #fff; border: 1px solid var(--border-color); border-radius: var(--border-radius-lg); padding: 1rem; height: 100%; box-shadow: var(--shadow-sm); }
+    .exp-card .video-frame { box-shadow: none; border-radius: var(--border-radius); }
+    .exp-card h3 { font-size: 1.2rem; font-weight: 700; margin: .9rem 0 .35rem; color: var(--text-primary); }
+    .exp-card p { font-size: .97rem; line-height: 1.55; }
+    .stat { font-weight: 700; color: var(--cr-accent); white-space: nowrap; }
+    .results-table { font-size: .98rem; }
+    .results-table th, .results-table td { text-align: center !important; vertical-align: middle !important; }
+    .results-table th:first-child, .results-table td:first-child { text-align: left !important; }
+    .results-table .ours { font-weight: 700; color: var(--cr-accent); }
+    .section-intro { max-width: 46rem; margin: 0 auto 2rem; text-align: center; color: var(--text-secondary); }
+    .results-carousel .item img { background: #fff; width: auto; max-width: 100%; max-height: 520px; margin: 0 auto; display: block; }
+    #bibtex-code { max-width: 100%; overflow-x: auto; }
+    @media screen and (max-width: 768px) {
+      .publication-title { font-size: 1.9rem !important; }
+      .highlight-number { font-size: 1.6rem; }
+      .results-table { font-size: .85rem; }
+      #bibtex-code { white-space: pre-wrap; word-break: break-word; font-size: .8rem; }
+      .results-carousel .item img { max-height: 360px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Scroll to top button -->
+  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <main id="main-content">
+
+  <!-- ===================== Title, authors and links ===================== -->
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <h1 class="title is-1 publication-title">CR-Grasp: Dexterous Grasp Optimization<br class="is-hidden-mobile"> via Differentiable Contact Refinement</h1>
+
+            <!-- TODO: author list in paper order. Wrap each name in <a href="HOMEPAGE" target="_blank">...</a>
+                 and add affiliation numbers as <sup>1</sup>. Remove the class "todo-text" when done. -->
+            <div class="is-size-5 publication-authors">
+              <span class="author-block">Xiangyu Zhang,</span>
+              <span class="author-block todo-text">co-authors,</span>
+              <span class="author-block">Shan Luo</span>
+            </div>
+            <div class="is-size-6 publication-authors publication-affiliations">
+              <span class="author-block todo-text">affiliations</span>
+            </div>
+
+            <div class="column has-text-centered">
+              <div class="publication-links">
+                <!-- TODO: replace ARXIV_ID once the preprint is online -->
+                <span class="link-block">
+                  <a href="https://arxiv.org/pdf/ARXIV_ID" target="_blank" class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon"><i class="fas fa-file-pdf"></i></span>
+                    <span>Paper</span>
+                  </a>
+                </span>
+                <span class="link-block">
+                  <a href="https://arxiv.org/abs/ARXIV_ID" target="_blank" class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon"><i class="ai ai-arxiv"></i></span>
+                    <span>arXiv</span>
+                  </a>
+                </span>
+                <span class="link-block">
+                  <a href="#video" class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon"><i class="fas fa-video"></i></span>
+                    <span>Video</span>
+                  </a>
+                </span>
+                <!-- Uncomment if the code is released
+                <span class="link-block">
+                  <a href="https://github.com/YOUR_GITHUB_USERNAME/CR-Grasp" target="_blank" class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon"><i class="fab fa-github"></i></span>
+                    <span>Code</span>
+                  </a>
+                </span>
+                -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Teaser ===================== -->
+  <section class="hero teaser">
+    <div class="container is-max-desktop">
+      <div class="hero-body">
+        <div class="video-frame">
+          <video id="teaser" poster="static/images/poster_teaser.jpg" autoplay muted loop playsinline preload="auto">
+            <source src="static/videos/teaser.mp4" type="video/mp4">
+          </video>
+        </div>
+        <h2 class="subtitle has-text-centered is-size-6 mt-4">
+          Both runs start from the same planned grasp. Executed open loop, the bottle slips.
+          CR-Grasp reads the binary contact sensors, refines the grasp and lifts the bottle (3&times; speed).
+        </h2>
+
+        <div class="columns is-centered mt-5">
+          <div class="column is-4">
+            <div class="highlight-box">
+              <div class="highlight-number">+34.7 to +39.3</div>
+              <div class="highlight-label">percentage points in success rate over open-loop execution, across three grasp planners</div>
+            </div>
+          </div>
+          <div class="column is-4">
+            <div class="highlight-box">
+              <div class="highlight-number">55.7% &rarr; 90.0%</div>
+              <div class="highlight-label">success rate on a second hand (Allegro Hand), without retuning</div>
+            </div>
+          </div>
+          <div class="column is-4">
+            <div class="highlight-box">
+              <div class="highlight-number">54.4% &rarr; 86.7%</div>
+              <div class="highlight-label">success rate in confined spaces, where the hand cannot retreat</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Abstract ===================== -->
+  <section class="section hero is-light">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Abstract</h2>
+          <div class="content has-text-justified">
+            <p>
+              Recent dexterous grasp planners can predict diverse grasp poses from visual observations. However, perception errors or object motion can lead to a mismatch between planned grasps and actual hand-object contacts. Existing refinement methods use contact feedback during execution, but they do not optimize the grasp pose, require retraining for different hands and sensor layouts, or are limited to predefined contact features or two-finger grasps. To address these limitations, we propose CR-Grasp, a training-free dexterous grasp optimization framework that refines grasp poses using contact feedback during execution. By fixing the binary contact readings within each refinement iteration, CR-Grasp obtains a differentiable contact-based objective through forward kinematics and optimizes the wrist pose and finger joint angles toward force closure. A closed-loop grasping system then executes the optimized grasp and repeats the optimization with updated contacts. Real-robot experiments show that CR-Grasp improves the average success rate over open-loop execution by 34.7 to 39.3 percentage points across three grasp planners, compared with at most 9.3 for a force-regulation baseline with the same sensing. Without retuning, it also raises the success rate on a second dexterous hand from 55.7% to 90.0%, paving the way for reliable dexterous grasping with binary contact sensing.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Key idea ===================== -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Key idea</h2>
+      <figure class="paper-figure">
+        <img src="static/images/fig1_concept.jpg" alt="An initial grasp with two contacts is refined over three iterations into a stable grasp with ten contacts" loading="lazy">
+        <figcaption class="figure-caption">
+          CR-Grasp refines a visually planned grasp using the contacts observed during execution. The initial grasp from an upstream planner forms two contacts and fails when executed alone. CR-Grasp reads the binary contact sensors, optimizes the grasp from the observed contact positions and normals, and regrasps the object, up to three times. The number of contacts grows from 2 to 10. With T(R,O) Grasp as the planner, the average success rate over ten objects rises from 54.0% to 88.7%.
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===================== Method ===================== -->
+  <section class="section hero is-light" id="method">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">How CR-Grasp works</h2>
+      <div class="columns is-vcentered">
+        <div class="column is-5">
+          <div class="content lead">
+            <p>
+              Binary contact sensors only report whether each sensor touches the object. The readings switch as contacts are made or lost, so a contact-based stability objective jumps whenever the contact set changes, and no gradient can be taken across these jumps.
+            </p>
+            <p>
+              CR-Grasp holds the readings fixed within each refinement iteration. The positions and normals of the sensors in contact then follow from the wrist pose and finger joint angles through forward kinematics, so the grasp can be optimized with gradients toward force closure. The hand re-executes the optimized grasp, reads the new contacts and starts the next iteration.
+            </p>
+          </div>
+        </div>
+        <div class="column is-7">
+          <figure class="paper-figure">
+            <img src="static/images/fig2_problem.png" alt="Problem formulation: contact matrix from forward kinematics and a piecewise continuous objective" loading="lazy">
+            <figcaption class="figure-caption">
+              (a) Grasp configuration and binary contact sensors. (b) Forward kinematics gives each sensor's position and normal, and the readings zero out the sensors not in contact. (c) The objective is continuous between contact changes. Each iteration (arrows 1 to 3) descends within one segment, and re-executing the grasp moves it to the next.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <figure class="paper-figure mt-5">
+        <img src="static/images/fig3_framework.png" alt="Overview of the CR-Grasp framework: robot system and refinement iterations" loading="lazy">
+        <figcaption class="figure-caption">
+          Overview of CR-Grasp. (a) Robot system: the target object is segmented and completed from an RGB-D view, an upstream planner proposes the initial grasp, and forward kinematics turns the binary readings into a contact matrix. (b) Each refinement iteration takes 10 Adam steps on an objective that combines a contact wrench term, a regularization term toward the initial grasp and a visual proximity term. The optimized grasp is executed and the contacts are updated. In this example, the number of contacts grows from 3 to 6, 8 and 11 before the object is lifted.
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===================== One trial ===================== -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">One trial, step by step</h2>
+      <div class="video-frame">
+        <video class="play-when-visible" poster="static/images/poster_trial_wineglass.jpg" muted loop playsinline preload="none">
+          <source src="static/videos/trial_wineglass.mp4" type="video/mp4">
+        </video>
+      </div>
+      <p class="figure-caption has-text-centered">A complete trial on a transparent plastic wine glass (3&times; speed).</p>
+      <figure class="paper-figure mt-5">
+        <img src="static/images/fig6_wineglass.jpg" alt="Key frames, contact maps, contact count and objective over the three refinement iterations" loading="lazy">
+        <figcaption class="figure-caption">
+          Key frames of the same trial, with the binary readings of all 16 sensors over time. The number of sensors in contact grows from 3 to 8 over three refinement iterations while the objective falls from 2.63 to 1.18, and the hand then lifts the glass.
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===================== Results ===================== -->
+  <section class="section hero is-light" id="results">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Results across three grasp planners</h2>
+      <p class="section-intro">
+        From the grasps of three upstream planners, we compare open-loop execution, JT-GFO (a force-regulation baseline with the same binary sensing) and CR-Grasp. LEAP Hand, ten objects, 30 trials per object and method.
+      </p>
+      <div class="columns is-vcentered">
+        <div class="column is-6">
+          <div class="table-container">
+            <table class="table is-fullwidth is-hoverable results-table">
+              <thead>
+                <tr><th>Planner</th><th>Open-loop</th><th>w/ JT-GFO</th><th>w/ CR-Grasp</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>T(R,O) Grasp</td><td>54.0</td><td>60.0</td><td class="ours">88.7</td></tr>
+                <tr><td>D(R,O) Grasp</td><td>47.3</td><td>56.7</td><td class="ours">86.7</td></tr>
+                <tr><td>CEDex</td><td>49.3</td><td>56.3</td><td class="ours">87.0</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="figure-caption">Average grasping success rate (%) over the ten objects.</p>
+        </div>
+        <div class="column is-6">
+          <figure class="paper-figure">
+            <img src="static/images/fig7_gains.png" alt="Success-rate gains of CR-Grasp and JT-GFO over open-loop execution with 95% confidence intervals" loading="lazy">
+            <figcaption class="figure-caption">
+              Gain in success rate over open-loop execution, pooled over 300 trials per method and planner. Error bars are 95% confidence intervals.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="video-frame mt-4">
+        <video class="play-when-visible" poster="static/images/poster_ten_objects.jpg" muted loop playsinline preload="none">
+          <source src="static/videos/ten_objects.mp4" type="video/mp4">
+        </video>
+      </div>
+      <p class="figure-caption has-text-centered">Grasp refinement with the LEAP Hand on the ten objects (3&times; speed).</p>
+    </div>
+  </section>
+
+  <!-- ===================== Robustness and generalization ===================== -->
+  <section class="section">
+    <div class="container is-max-widescreen">
+      <h2 class="title is-3 has-text-centered">Robustness and generalization</h2>
+      <div class="columns is-multiline">
+        <div class="column is-6">
+          <div class="exp-card">
+            <div class="video-frame">
+              <video class="play-when-visible" poster="static/images/poster_disturbance.jpg" muted loop playsinline preload="none">
+                <source src="static/videos/disturbance.mp4" type="video/mp4">
+              </video>
+            </div>
+            <h3>In-process object disturbance</h3>
+            <p>The object is rotated by hand after the second iteration. CR-Grasp continues from the new contact readings, without new visual input, and reaches nine contacts on both objects.</p>
+          </div>
+        </div>
+        <div class="column is-6">
+          <div class="exp-card">
+            <div class="video-frame">
+              <video class="play-when-visible" poster="static/images/poster_deformable.jpg" muted loop playsinline preload="none">
+                <source src="static/videos/deformable.mp4" type="video/mp4">
+              </video>
+            </div>
+            <h3>Deformable objects</h3>
+            <p>CR-Grasp stops each finger at contact. Success rate <span class="stat">55% &rarr; 90%</span> on an empty sugar box and <span class="stat">45% &rarr; 95%</span> on an empty water bottle, while the deformation rate drops from 95% to 15% and from 50% to 5% (20 trials per object).</p>
+          </div>
+        </div>
+        <div class="column is-6">
+          <div class="exp-card">
+            <div class="video-frame">
+              <video class="play-when-visible" poster="static/images/poster_confined.jpg" muted loop playsinline preload="none">
+                <source src="static/videos/confined.mp4" type="video/mp4">
+              </video>
+            </div>
+            <h3>Confined spaces</h3>
+            <p>Between two walls 19&nbsp;cm apart, the hand cannot retreat, so CR-Grasp refines the grasp while keeping contact. Average success rate <span class="stat">54.4% &rarr; 86.7%</span> on three objects.</p>
+          </div>
+        </div>
+        <div class="column is-6">
+          <div class="exp-card">
+            <div class="video-frame">
+              <video class="play-when-visible" poster="static/images/poster_allegro.jpg" muted loop playsinline preload="none">
+                <source src="static/videos/allegro.mp4" type="video/mp4">
+              </video>
+            </div>
+            <h3>A second hand: Allegro Hand</h3>
+            <p>Only the hand kinematics and the calibrated sensor poses change, and no parameter is retuned. Average success rate <span class="stat">55.7% &rarr; 90.0%</span> on ten objects, five of them new.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Figure gallery ===================== -->
+  <section class="hero is-small is-light">
+    <div class="hero-body">
+      <div class="container">
+        <h2 class="title is-3 has-text-centered">More results</h2>
+        <div id="results-carousel" class="carousel results-carousel">
+          <div class="item">
+            <img src="static/images/fig8_leap_gallery.jpg" alt="Successful grasps refined by CR-Grasp with the LEAP Hand on ten objects" loading="lazy">
+            <h2 class="subtitle has-text-centered">Successful grasps refined by CR-Grasp with the LEAP Hand on the ten objects.</h2>
+          </div>
+          <div class="item">
+            <img src="static/images/fig9_series.jpg" alt="Refinement iterations on the coffee can, cookie box and power drill" loading="lazy">
+            <h2 class="subtitle has-text-centered">Refinement iterations on the coffee can, the cookie box and the power drill, with success rate, contact count and Q1 over all trials.</h2>
+          </div>
+          <div class="item">
+            <img src="static/images/fig10_disturbance.jpg" alt="Grasp refinement under in-process object disturbances" loading="lazy">
+            <h2 class="subtitle has-text-centered">Refinement under in-process disturbances: the object is rotated by hand, and refinement continues from the new contacts.</h2>
+          </div>
+          <div class="item">
+            <img src="static/images/fig11_deformable.jpg" alt="Grasping deformable objects with and without CR-Grasp" loading="lazy">
+            <h2 class="subtitle has-text-centered">Deformable objects: open-loop execution presses into the objects, while CR-Grasp stops at contact.</h2>
+          </div>
+          <div class="item">
+            <img src="static/images/fig12_confined.jpg" alt="Grasp refinement in confined spaces between two walls" loading="lazy">
+            <h2 class="subtitle has-text-centered">Refinement in confined spaces, without opening the fingers or retreating.</h2>
+          </div>
+          <div class="item">
+            <img src="static/images/fig13_allegro.jpg" alt="Successful grasps refined by CR-Grasp with the Allegro Hand" loading="lazy">
+            <h2 class="subtitle has-text-centered">Successful grasps refined by CR-Grasp with the Allegro Hand, with the same objective, optimizer and weights.</h2>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Full video ===================== -->
+  <section class="section" id="video">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Video</h2>
+      <div class="video-frame">
+        <video controls preload="none" poster="static/images/poster_full_video.jpg">
+          <source src="static/videos/CR-Grasp_video.mp4" type="video/mp4">
+        </video>
+      </div>
+      <!-- If the video is uploaded to YouTube, replace the block above with:
+      <div class="publication-video">
+        <iframe src="https://www.youtube.com/embed/YOUTUBE_VIDEO_ID" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+      </div>
+      -->
+    </div>
+  </section>
+
+  <!-- ===================== BibTeX ===================== -->
+  <section class="section hero is-light" id="BibTeX">
+    <div class="container is-max-desktop content">
+      <div class="bibtex-header">
+        <h2 class="title">BibTeX</h2>
+        <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
+          <i class="fas fa-copy"></i>
+          <span class="copy-text">Copy</span>
+        </button>
+      </div>
+      <!-- TODO: complete the author list and the arXiv ID -->
+      <pre id="bibtex-code"><code>@article{zhang2026crgrasp,
+  title   = {{CR-Grasp}: Dexterous Grasp Optimization via Differentiable Contact Refinement},
+  author  = {Zhang, Xiangyu and ... and Luo, Shan},
+  journal = {arXiv preprint arXiv:ARXIV_ID},
+  year    = {2026}
+}</code></pre>
+    </div>
+  </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-8">
+          <div class="content">
+            <p>
+              This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+              You are free to borrow the source code of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
+              Commons Attribution-ShareAlike 4.0 International License</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Play the result videos only while they are on screen -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var videos = document.querySelectorAll('video.play-when-visible');
+      if (!('IntersectionObserver' in window)) {
+        videos.forEach(function (v) { v.play().catch(function () {}); });
+        return;
+      }
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) { entry.target.play().catch(function () {}); }
+          else { entry.target.pause(); }
+        });
+      }, { threshold: 0.4 });
+      videos.forEach(function (v) { observer.observe(v); });
+    });
+  </script>
+
+</body>
+</html>
