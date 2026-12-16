@@ -1,7 +1,19 @@
 # CR-Grasp project page
 
-Project page for **CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement**.
+Project page for **CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement** ([arXiv:2612.23841](https://arxiv.org/abs/2612.23841)).
 
-The page is a static site (`index.html` plus `static/`) served with GitHub Pages.
+Live at https://xiangyuu10-sudo.github.io/CR-grasp/
 
-This page was built using the [Academic Project Page Template](https://github.com/eliahuhorwitz/Academic-project-page-template), which was adopted from the [Nerfies](https://nerfies.github.io) project page. The website is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/).
+The site is a single static page served with GitHub Pages. It has no build step and loads nothing from other servers.
+
+```
+index.html          the page: markup, styles and scripts in one file
+static/videos/      clips cut from the supplementary video, and the full video
+static/images/      poster frames, the framework figure, favicon, link preview
+static/fonts/       Source Serif 4 and Inter (SIL Open Font License, licences included)
+.nojekyll           tells GitHub Pages to serve the files as they are
+```
+
+## Optional
+
+The authors' names are plain text. To link one to a homepage, search `index.html` for `TODO` and wrap the name in a link there.

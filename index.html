@@ -4,89 +4,63 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!-- ===================================================================
-       Before publishing, search this file for "TODO" and fill in:
-         1. the author list and affiliations (hero, BibTeX, meta tags)
-         2. the arXiv ID (Paper and arXiv buttons, BibTeX, citation_pdf_url)
-       =================================================================== -->
+  <!-- =====================================================================
+       Optional: link the authors' names to their homepages.
+       Search this file for "TODO".
+       ===================================================================== -->
 
-  <!-- Primary Meta Tags -->
-  <meta name="title" content="CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement">
+  <title>CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement</title>
   <meta name="description" content="CR-Grasp refines dexterous grasps in a closed loop from binary contact feedback, raising success rates by 34.7 to 39.3 points across three grasp planners.">
-  <meta name="keywords" content="dexterous grasping, contact sensing, grasp refinement, differentiable optimization, binary contact sensors, force closure, LEAP Hand, Allegro Hand, robotic manipulation">
-  <!-- TODO: add the co-authors in paper order -->
-  <meta name="author" content="Xiangyu Zhang, Shan Luo">
-  <meta name="robots" content="index, follow">
-  <meta name="language" content="English">
+  <meta name="keywords" content="dexterous grasping, contact sensing, grasp refinement, differentiable optimization, binary contact sensors, force closure, LEAP Hand, Allegro Hand">
+  <meta name="author" content="Xiangyu Zhang, Zhiyuan Wu, Aiguo Song, Yongqiang Zhao, Xuyang Zhang, Emmanouil Spyrakos-Papastavridis, Jiankang Deng, Shan Luo">
+  <meta name="theme-color" content="#0d0d0d">
+  <meta name="color-scheme" content="dark">
 
-  <!-- Open Graph (link previews on social media and chat apps) -->
+  <!-- Link previews -->
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="CR-Grasp">
   <meta property="og:title" content="CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement">
-  <meta property="og:description" content="CR-Grasp refines dexterous grasps in a closed loop from binary contact feedback, raising success rates by 34.7 to 39.3 points across three grasp planners.">
+  <meta property="og:description" content="A robot hand corrects a planned grasp from what it actually touches. Training-free, with 16 on/off contact sensors.">
   <meta property="og:url" content="https://xiangyuu10-sudo.github.io/CR-grasp/">
   <meta property="og:image" content="https://xiangyuu10-sudo.github.io/CR-grasp/static/images/social_preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="CR-Grasp refines an initial grasp with two contacts into a stable grasp with ten contacts">
-
-  <!-- Twitter / X -->
+  <meta property="og:image:alt" content="Open-loop execution drops a mustard bottle; CR-Grasp refines the same grasp and lifts it">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement">
-  <meta name="twitter:description" content="CR-Grasp refines dexterous grasps in a closed loop from binary contact feedback, raising success rates by 34.7 to 39.3 points across three grasp planners.">
+  <meta name="twitter:description" content="A robot hand corrects a planned grasp from what it actually touches. Training-free, with 16 on/off contact sensors.">
   <meta name="twitter:image" content="https://xiangyuu10-sudo.github.io/CR-grasp/static/images/social_preview.png">
-  <meta name="twitter:image:alt" content="CR-Grasp refines an initial grasp with two contacts into a stable grasp with ten contacts">
 
   <!-- Google Scholar -->
   <meta name="citation_title" content="CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement">
-  <!-- TODO: one citation_author line per author, in paper order -->
   <meta name="citation_author" content="Zhang, Xiangyu">
+  <meta name="citation_author_institution" content="Southeast University">
+  <meta name="citation_author_institution" content="King&#39;s College London">
+  <meta name="citation_author" content="Wu, Zhiyuan">
+  <meta name="citation_author_institution" content="King&#39;s College London">
+  <meta name="citation_author" content="Song, Aiguo">
+  <meta name="citation_author_institution" content="Southeast University">
+  <meta name="citation_author" content="Zhao, Yongqiang">
+  <meta name="citation_author_institution" content="King&#39;s College London">
+  <meta name="citation_author" content="Zhang, Xuyang">
+  <meta name="citation_author_institution" content="King&#39;s College London">
+  <meta name="citation_author" content="Spyrakos-Papastavridis, Emmanouil">
+  <meta name="citation_author_institution" content="King&#39;s College London">
+  <meta name="citation_author" content="Deng, Jiankang">
+  <meta name="citation_author_institution" content="Imperial College London">
   <meta name="citation_author" content="Luo, Shan">
+  <meta name="citation_author_institution" content="University of Oxford">
   <meta name="citation_publication_date" content="2026">
-  <!-- TODO: replace ARXIV_ID -->
-  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/ARXIV_ID">
+  <meta name="citation_arxiv_id" content="2612.23841">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2612.23841">
 
-  <meta name="theme-color" content="#1e293b">
+  <link rel="canonical" href="https://xiangyuu10-sudo.github.io/CR-grasp/">
+  <link rel="icon" type="image/x-icon" href="static/images/favicon.ico?v=2">
+  <link rel="apple-touch-icon" href="static/images/apple-touch-icon.png?v=2">
+  <link rel="preload" as="font" type="font/woff2" href="static/fonts/source-serif-4-roman.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="static/fonts/inter-latin.woff2" crossorigin>
 
-  <!-- Preconnect for performance -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://ajax.googleapis.com">
-  <link rel="preconnect" href="https://cdn.jsdelivr.net">
-
-  <title>CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement</title>
-
-  <!-- Favicon and app icons -->
-  <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">
-  <link rel="apple-touch-icon" href="static/images/apple-touch-icon.png">
-
-  <!-- Critical CSS -->
-  <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-
-  <!-- Non-critical CSS -->
-  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript>
-    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  </noscript>
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <!-- Scripts -->
-  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script defer src="static/js/bulma-carousel.min.js"></script>
-  <script defer src="static/js/bulma-slider.min.js"></script>
-  <script defer src="static/js/index.js"></script>
-
-  <!-- Structured data for search engines -->
+  <script>document.documentElement.className += " js";</script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -94,438 +68,1016 @@
     "headline": "CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement",
     "description": "CR-Grasp refines dexterous grasps in a closed loop from binary contact feedback, raising success rates by 34.7 to 39.3 points across three grasp planners.",
     "author": [
-      {"@type": "Person", "name": "Xiangyu Zhang"},
-      {"@type": "Person", "name": "Shan Luo"}
+      {"@type": "Person", "name": "Xiangyu Zhang", "affiliation": [{"@type": "Organization", "name": "Southeast University"}, {"@type": "Organization", "name": "King's College London"}]},
+      {"@type": "Person", "name": "Zhiyuan Wu", "affiliation": {"@type": "Organization", "name": "King's College London"}},
+      {"@type": "Person", "name": "Aiguo Song", "affiliation": {"@type": "Organization", "name": "Southeast University"}},
+      {"@type": "Person", "name": "Yongqiang Zhao", "affiliation": {"@type": "Organization", "name": "King's College London"}},
+      {"@type": "Person", "name": "Xuyang Zhang", "affiliation": {"@type": "Organization", "name": "King's College London"}},
+      {"@type": "Person", "name": "Emmanouil Spyrakos-Papastavridis", "affiliation": {"@type": "Organization", "name": "King's College London"}},
+      {"@type": "Person", "name": "Jiankang Deng", "affiliation": {"@type": "Organization", "name": "Imperial College London"}},
+      {"@type": "Person", "name": "Shan Luo", "affiliation": {"@type": "Organization", "name": "University of Oxford"}}
     ],
     "datePublished": "2026",
+    "identifier": "arXiv:2612.23841",
+    "sameAs": "https://arxiv.org/abs/2612.23841",
     "keywords": ["dexterous grasping", "contact sensing", "grasp refinement", "differentiable optimization"],
-    "isAccessibleForFree": true,
     "url": "https://xiangyuu10-sudo.github.io/CR-grasp/",
     "image": "https://xiangyuu10-sudo.github.io/CR-grasp/static/images/social_preview.png"
   }
   </script>
 
-  <!-- Page-specific styles (the template's own styles stay in static/css/index.css) -->
   <style>
-    :root { --cr-accent: #e8741c; }
-    .publication-title { font-size: 2.6rem !important; }
-    .publication-affiliations { color: var(--text-secondary); margin-top: .4rem; }
-    .todo-text { background: #fff3bf; border-radius: 4px; padding: 0 .35em; }
-    .lead { font-size: 1.08rem; color: var(--text-primary); }
-    .video-frame { border-radius: var(--border-radius-lg); overflow: hidden; box-shadow: var(--shadow-lg); background: #000; }
-    .video-frame video { display: block; width: 100%; height: auto; }
-    .paper-figure img { display: block; width: 100%; height: auto; border-radius: var(--border-radius); box-shadow: var(--shadow-md); background: #fff; }
-    .figure-caption { font-size: .95rem; color: var(--text-secondary); margin-top: .75rem; line-height: 1.55; }
-    .highlight-box { background: #fff; border: 1px solid var(--border-color); border-radius: var(--border-radius-lg); padding: 1.25rem 1rem; height: 100%; box-shadow: var(--shadow-sm); text-align: center; }
-    .highlight-number { font-size: 1.9rem; font-weight: 800; color: var(--cr-accent); line-height: 1.15; }
-    .highlight-label { font-size: .95rem; color: var(--text-secondary); margin-top: .4rem; line-height: 1.45; }
-    .exp-card { background: #fff; border: 1px solid var(--border-color); border-radius: var(--border-radius-lg); padding: 1rem; height: 100%; box-shadow: var(--shadow-sm); }
-    .exp-card .video-frame { box-shadow: none; border-radius: var(--border-radius); }
-    .exp-card h3 { font-size: 1.2rem; font-weight: 700; margin: .9rem 0 .35rem; color: var(--text-primary); }
-    .exp-card p { font-size: .97rem; line-height: 1.55; }
-    .stat { font-weight: 700; color: var(--cr-accent); white-space: nowrap; }
-    .results-table { font-size: .98rem; }
-    .results-table th, .results-table td { text-align: center !important; vertical-align: middle !important; }
-    .results-table th:first-child, .results-table td:first-child { text-align: left !important; }
-    .results-table .ours { font-weight: 700; color: var(--cr-accent); }
-    .section-intro { max-width: 46rem; margin: 0 auto 2rem; text-align: center; color: var(--text-secondary); }
-    .results-carousel .item img { background: #fff; width: auto; max-width: 100%; max-height: 520px; margin: 0 auto; display: block; }
-    #bibtex-code { max-width: 100%; overflow-x: auto; }
-    @media screen and (max-width: 768px) {
-      .publication-title { font-size: 1.9rem !important; }
-      .highlight-number { font-size: 1.6rem; }
-      .results-table { font-size: .85rem; }
-      #bibtex-code { white-space: pre-wrap; word-break: break-word; font-size: .8rem; }
-      .results-carousel .item img { max-height: 360px; }
+    /* ---------- Fonts (self-hosted, SIL Open Font License) ---------- */
+    @font-face { font-family: "Source Serif 4"; src: url("static/fonts/source-serif-4-roman.woff2") format("woff2"); font-weight: 200 900; font-style: normal; font-display: swap; }
+    @font-face { font-family: "Source Serif 4"; src: url("static/fonts/source-serif-4-italic.woff2") format("woff2"); font-weight: 200 900; font-style: italic; font-display: swap; }
+    @font-face { font-family: "Inter"; src: url("static/fonts/inter-latin.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+
+    /* ---------- Tokens ---------- */
+    :root {
+      --backdrop: #0d0d0d;   /* the black cloth behind the robot, and the video's own background */
+      --chalk: #f1efea;      /* headings */
+      --body: #d6d3cc;       /* running text */
+      --ash: #a9a69f;        /* captions and secondary text */
+      --dim: #8a8781;        /* axis lines, tertiary marks */
+      --rule: rgba(241, 239, 234, .16);
+      --contact: #e47c21;    /* a sensor in contact; CR-Grasp */
+      --context: #8d8a84;    /* open loop and the baseline in the chart */
+      --serif: "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif;
+      --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+      --pad: clamp(1.25rem, 4.4vw, 3.5rem);
+      --radius: 10px;
+    }
+
+    /* ---------- Base ---------- */
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-behavior: smooth; }
+    body { margin: 0; background: var(--backdrop); color: var(--body); font: 400 1.0625rem/1.6 var(--sans); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    img, video, svg { display: block; max-width: 100%; }
+    h1, h2, h3, p, figure, ol, ul, pre { margin: 0; }
+    a { color: var(--chalk); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+    a:hover { text-decoration-color: var(--contact); }
+    :focus-visible { outline: 2px solid var(--contact); outline-offset: 3px; border-radius: 4px; }
+    ::selection { background: var(--contact); color: var(--backdrop); }
+    sub { font-size: .68em; line-height: 0; }
+    .v { font-family: var(--serif); font-style: italic; font-size: 1.08em; }   /* a math variable */
+    .wrap { max-width: calc(1200px + 2 * var(--pad)); margin-inline: auto; padding-inline: var(--pad); }
+    .skip { position: absolute; left: -999px; top: 0; background: var(--chalk); color: var(--backdrop); padding: .6rem 1rem; z-index: 10; }
+    .skip:focus { left: var(--pad); top: .75rem; }
+    .todo { border-bottom: 1px dashed var(--contact); color: var(--ash); }
+
+    /* ---------- Buttons ---------- */
+    .btn { display: inline-flex; align-items: center; font: 600 .92rem/1 var(--sans); padding: .78rem 1.2rem; border-radius: 999px; border: 1px solid var(--rule); background: transparent; color: var(--chalk); text-decoration: none; cursor: pointer; }
+    .btn:hover { border-color: var(--chalk); }
+    .btn--solid { background: var(--chalk); border-color: var(--chalk); color: var(--backdrop); }
+    .btn--solid:hover { background: #fff; }
+    .btn[aria-disabled="true"] { color: var(--ash); border-style: dashed; cursor: default; background: transparent; }
+    .btn[aria-disabled="true"]:hover { border-color: var(--rule); }
+
+    /* ---------- Hero ---------- */
+    .hero { padding-top: clamp(2rem, 4.2vw, 3.25rem); }
+    .title { font: 400 clamp(2.15rem, 5.1vw, 3.9rem)/1.05 var(--serif); letter-spacing: -.016em; color: var(--chalk); max-width: 20em; text-wrap: balance; }
+    .hero-meta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 1.1rem 2.5rem; margin-top: clamp(1.1rem, 2.2vw, 1.6rem); }
+    .lede { font-size: clamp(1.15rem, 1.75vw, 1.42rem); line-height: 1.45; letter-spacing: -.004em; color: var(--chalk); max-width: 27em; text-wrap: pretty; }
+    .compare-foot { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2.2727%; row-gap: 1.5rem; margin-top: 1rem; align-items: start; }
+    .compare-foot .caption { margin-top: 0; max-width: 30em; }
+    .actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .byline { font-size: .98rem; line-height: 1.5; flex: 1 1 24rem; max-width: 45rem; }
+    .byline sup { font-size: .7em; line-height: 0; }
+    .env { display: inline-block; width: 1.25em; height: .94em; vertical-align: -.08em; fill: none; stroke: currentColor; stroke-width: 1.3; stroke-linejoin: round; stroke-linecap: round; }
+    sup .env { margin-left: .1em; }
+    .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    .authors { color: var(--chalk); }
+    .authors span { white-space: nowrap; }
+    .authors a { text-decoration: none; }
+    .authors a:hover { text-decoration: underline; }
+    .affil { color: var(--ash); margin-top: .35rem; font-size: .92rem; display: flex; flex-wrap: wrap; column-gap: 1.2em; }
+    .affil span { white-space: nowrap; }
+    .affil sup { margin-right: .15em; }
+
+    .compare { margin-top: clamp(1.6rem, 3.2vw, 2.4rem); }
+    .compare-labels { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2.2727%; margin-bottom: .65rem; }
+    .who { display: inline-flex; align-items: center; gap: .55rem; font: 600 .95rem/1.25 var(--sans); color: var(--chalk); }
+    .who::before { content: ""; flex: none; width: .68rem; height: .68rem; border-radius: 50%; }
+    .who--open::before { border: 2px solid var(--ash); }
+    .who--cr::before { background: var(--contact); }
+    .compare-stage { position: relative; }
+    .compare-stage video { width: 100%; height: auto; aspect-ratio: 1440 / 640; }
+    .who--float { display: none; position: absolute; left: 0; top: 50%; transform: translateY(-50%); }
+    .compare.is-tall .compare-labels { grid-template-columns: 1fr; }
+    .compare.is-tall .compare-labels .who--cr { display: none; }
+    .compare.is-tall .who--float { display: inline-flex; }
+    .compare.is-tall .compare-stage video { aspect-ratio: 720 / 1360; }
+    .caption { font-size: .92rem; line-height: 1.55; color: var(--ash); margin-top: .9rem; max-width: 46em; }
+
+    /* ---------- Screens (every framed video) ---------- */
+    .screen { position: relative; border-radius: var(--radius); overflow: hidden; background: #000; box-shadow: 0 0 0 1px var(--rule); }
+    .screen video { width: 100%; height: auto; }
+    .bigplay { position: absolute; inset: 0; width: 100%; border: 0; padding: 0; background: rgba(13, 13, 13, .28); color: var(--backdrop); cursor: pointer; display: grid; place-items: center; }
+    .bigplay span { width: clamp(4rem, 8vw, 5.5rem); aspect-ratio: 1; border-radius: 50%; background: var(--chalk); display: grid; place-items: center; transition: transform .15s; }
+    .bigplay:hover span { transform: scale(1.06); }
+    .bigplay svg { width: 34%; height: 34%; fill: currentColor; margin-left: 6%; }
+    .pp { position: absolute; right: .6rem; bottom: .6rem; width: 2.25rem; height: 2.25rem; padding: 0; border: 0; border-radius: 50%; background: rgba(13, 13, 13, .7); color: var(--chalk); display: grid; place-items: center; cursor: pointer; opacity: 0; transition: opacity .15s; }
+    .pp svg { width: .8rem; height: .8rem; fill: currentColor; }
+    .pp .i-play { display: none; }
+    .pp[aria-pressed="true"] .i-play { display: block; }
+    .pp[aria-pressed="true"] .i-pause { display: none; }
+    .has-pp:hover .pp, .pp:focus-visible, .pp[aria-pressed="true"] { opacity: 1; }
+    @media (hover: none) { .pp { opacity: .9; } }
+
+    /* ---------- Acts ---------- */
+    .act { padding-top: clamp(4.75rem, 11vw, 9.5rem); }
+    .act-head { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); column-gap: clamp(2rem, 7vw, 7rem); row-gap: 1.25rem; align-items: start; margin-bottom: clamp(2rem, 4.5vw, 3.5rem); }
+    .statement { font: 400 clamp(1.85rem, 3.5vw, 2.9rem)/1.1 var(--serif); letter-spacing: -.013em; color: var(--chalk); text-wrap: balance; }
+    .prose p + p { margin-top: 1em; }
+    .prose { max-width: 36em; }
+    .prose strong { color: var(--chalk); font-weight: 600; }
+
+    /* ---------- The idea: objective diagram ---------- */
+    .stair { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: clamp(2rem, 6vw, 5.5rem); row-gap: 1.75rem; align-items: center; border-block: 1px solid var(--rule); padding-block: clamp(1.5rem, 3.5vw, 2.75rem); }
+    .plot { position: relative; aspect-ratio: 700 / 420; }
+    .plot svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+    .plot .axis { fill: none; stroke: var(--dim); stroke-width: 1.25; }
+    .plot .guide { fill: none; stroke: var(--dim); stroke-width: 1; stroke-dasharray: 2 4; }
+    .plot .seg { fill: none; stroke: var(--chalk); stroke-width: 2.25; stroke-linecap: round; opacity: .3; transition: opacity .35s; }
+    .plot .seg.is-on { opacity: 1; }
+    .plot .jump { fill: none; stroke: var(--chalk); stroke-width: 1.25; stroke-dasharray: 3 4; opacity: .4; transition: opacity .3s, stroke .3s; }
+    .plot .jump.is-on { stroke: var(--contact); opacity: 1; }
+    .plot .open { fill: var(--backdrop); stroke: var(--chalk); stroke-width: 1.75; }
+    .plot .start { fill: var(--chalk); }
+    .plot .tick { fill: var(--contact); opacity: 0; transition: opacity .15s; }
+    .plot .tick.is-on { opacity: 1; }
+    .plot #grasp { fill: var(--contact); }
+    .plot #grasp-halo { fill: none; stroke: var(--contact); stroke-opacity: .4; stroke-width: 1.5; }
+    .lb { position: absolute; font-size: .8rem; line-height: 1; color: var(--ash); white-space: nowrap; }
+    .lb--y { left: 9.1%; top: 3%; }
+    .lb--x { right: 5.5%; top: 91.6%; }
+    .lb--g { top: 90.6%; transform: translateX(-50%); color: var(--chalk); font-size: 1.05rem; }
+    .lb--r { transform: translate(-100%, -50%); transition: color .3s; }
+    .lb--r.is-on { color: var(--chalk); }
+    .lb--n { width: 1.35rem; height: 1.35rem; margin: -.675rem 0 0 -.675rem; border-radius: 50%; border: 1px solid var(--dim); display: grid; place-items: center; font-size: .72rem; font-weight: 600; transition: background .3s, color .3s, border-color .3s; }
+    .lb--n.is-on { background: var(--chalk); border-color: var(--chalk); color: var(--backdrop); }
+
+    .readout-title { font-weight: 600; color: var(--chalk); font-size: .95rem; }
+    .cells { display: flex; align-items: flex-start; gap: .9rem; margin-top: .8rem; }
+    .cells-group { display: grid; gap: .35rem; }
+    .cells-row { display: flex; gap: .55rem; }
+    .cells-finger { display: flex; gap: .2rem; }
+    .cell { width: clamp(.8rem, 1.55vw, 1.05rem); aspect-ratio: 1; border-radius: 3px; background: rgba(241, 239, 234, .13); transition: background .25s; }
+    .cell.is-on { background: var(--contact); }
+    .cell.is-new { animation: touch .6s ease-out; }
+    @keyframes touch { 0% { transform: scale(.55); } 55% { transform: scale(1.3); } 100% { transform: scale(1); } }
+    .cells-name { font-size: .75rem; color: var(--ash); }
+    .readout-count { margin-top: .9rem; color: var(--chalk); }
+    .readout-count b { font-weight: 600; font-variant-numeric: tabular-nums; }
+    .stair-state { margin-top: .9rem; min-height: 6.5em; font-size: .98rem; max-width: 28em; }
+    .stair-nav { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin-top: .6rem; }
+    .stair-step, .stair-replay { font: 500 .82rem/1 var(--sans); padding: .5rem .8rem; border-radius: 999px; border: 1px solid var(--rule); background: transparent; color: var(--ash); cursor: pointer; }
+    .stair-step:hover, .stair-replay:hover { border-color: var(--chalk); color: var(--chalk); }
+    .stair-step[aria-pressed="true"] { background: var(--chalk); border-color: var(--chalk); color: var(--backdrop); }
+    .stair-nav[hidden] { display: none; }
+    .stair-replay { border-color: transparent; text-decoration: underline; text-underline-offset: .2em; padding-inline: .5rem; }
+    .stair-caption { grid-column: 1 / -1; margin-top: 0; }
+
+    .sheet { margin-top: clamp(2.5rem, 5.5vw, 4.5rem); }
+    .sheet-paper { display: block; background: #fff; border-radius: var(--radius); padding: clamp(.6rem, 2vw, 1.75rem); }
+    .sheet-paper img { width: 100%; height: auto; }
+
+    /* ---------- One trial ---------- */
+    .trial { display: grid; grid-template-columns: minmax(0, 46fr) minmax(0, 54fr); column-gap: clamp(1.75rem, 4.5vw, 4rem); row-gap: 1.5rem; align-items: center; }
+    .trial .screen video { aspect-ratio: 856 / 836; }
+    .trial-nav { display: flex; flex-wrap: wrap; gap: .45rem; }
+    .trial-nav .stair-step { font-size: .92rem; padding: .62rem 1rem; }
+    .trial-nav[hidden] { display: none; }
+    .trial-status { margin-top: 1rem; color: var(--chalk); max-width: 34em; }
+    .js .trial-status { min-height: 1.6em; }
+    @media (min-width: 861px) and (max-width: 1100px), (max-width: 520px) { .js .trial-status { min-height: 3.2em; } }
+    .trial-read { display: grid; grid-template-columns: clamp(6.25rem, 30%, 11.5rem) minmax(0, 1fr); column-gap: clamp(1rem, 3vw, 2.25rem); align-items: center; margin-top: clamp(1.1rem, 2.2vw, 1.6rem); }
+    .hand-card { background: #fff; border-radius: 8px; }
+    .hand { width: 100%; height: auto; }
+    .hand .part { fill: #f1f0ee; stroke: #898988; stroke-width: 3; }
+    .hand .pad { fill: #d7d5d2; stroke: #959494; stroke-width: 2; transform-box: fill-box; transform-origin: center; transition: fill .2s, stroke .2s; }
+    .hand .is-on .pad { fill: var(--contact); stroke: #b0601a; }
+    .hand .ring { fill: none; stroke: #1f2f4a; stroke-width: 4; opacity: 0; transition: opacity .2s; }
+    .hand .is-new .ring { opacity: 1; }
+    .hand .is-pulse .pad { animation: touch .6s ease-out; }
+    .hand-count { margin-top: .6rem; font-size: .88rem; line-height: 1.35; color: var(--ash); }
+    .hand-count b { color: var(--chalk); font-weight: 600; font-variant-numeric: tabular-nums; }
+    .tplot { position: relative; aspect-ratio: 440 / 280; }
+    .tplot svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+    .tplot .axis { fill: none; stroke: var(--dim); stroke-width: 1.25; }
+    .tplot .exit { fill: none; stroke: var(--ash); stroke-width: 1; stroke-dasharray: 5 5; }
+    .tplot .tseg { fill: none; stroke: var(--chalk); stroke-width: 2; stroke-linecap: round; }
+    .tp { position: absolute; width: .62rem; height: .62rem; margin: -.31rem 0 0 -.31rem; border-radius: 50%; background: var(--chalk); box-shadow: 0 0 0 2px var(--backdrop); }
+    .tp.is-now { background: var(--contact); }
+    .tl { position: absolute; font-size: .78rem; line-height: 1; color: var(--ash); white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .tl--title { left: 0; top: 0; }
+    .tl--y { left: 8.6%; transform: translate(-100%, -50%); }
+    .tl--x { top: 84.3%; transform: translateX(-50%); }
+    .tl--xt { left: 54.09%; top: 92.5%; transform: translateX(-50%); }
+    .tl--exit { left: 12.7%; top: 61.4%; }
+    .tl--v { color: var(--chalk); font-weight: 600; font-size: .9rem; transform: translate(-50%, -100%); }
+    .steps { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: clamp(1rem, 3vw, 2.5rem); row-gap: 1.5rem; margin-top: clamp(1.75rem, 3.5vw, 2.75rem); }
+    .steps li { border-top: 1px solid var(--rule); padding-top: .9rem; font-size: .95rem; }
+    .steps .g { font: italic 400 1.6rem/1 var(--serif); color: var(--chalk); }
+    .steps .g sub { font-style: normal; }
+    .steps .when { color: var(--ash); margin-left: .5rem; }
+    .dots { display: flex; gap: 3px; margin: .9rem 0 .7rem; }
+    .dots i { flex: 1 1 0; max-width: 11px; aspect-ratio: 1; border-radius: 50%; background: rgba(241, 239, 234, .16); }
+    .dots i.on { background: var(--contact); }
+    .steps b { color: var(--chalk); font-weight: 600; }
+    .steps .obj { display: block; color: var(--ash); }
+
+    /* ---------- Results: meter list ---------- */
+    .meters { display: grid; gap: clamp(1.4rem, 2.6vw, 2rem); position: relative; }
+    .meter-group h3 { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; font: 600 1rem/1.3 var(--sans); color: var(--chalk); margin-bottom: .5rem; }
+    .meter-group h3 span { font-weight: 400; font-size: .88rem; color: var(--ash); }
+    .meter-row { display: grid; grid-template-columns: 5.6rem minmax(0, 1fr) 2.7rem; column-gap: .9rem; align-items: center; padding: .3rem 0; font-size: .92rem; color: var(--ash); border-radius: 4px; }
+    .meter-track { height: 10px; background: rgba(241, 239, 234, .09); border-radius: 0 4px 4px 0; }
+    .meter-fill { display: block; height: 100%; width: calc(var(--v) * 1%); background: var(--context); border-radius: 0 4px 4px 0; }
+    .meter-val { text-align: right; font-variant-numeric: tabular-nums; }
+    .meter-row--cr { color: var(--chalk); font-weight: 600; }
+    .meter-row--cr .meter-fill { background: var(--contact); }
+    .meters.is-hot .meter-row { opacity: .45; }
+    .meters.is-hot .meter-row.is-hot { opacity: 1; }
+    .tip { position: absolute; z-index: 2; left: 0; top: 0; max-width: 17rem; padding: .6rem .75rem; border-radius: 8px; background: var(--chalk); color: #2a2927; font-size: .82rem; line-height: 1.4; pointer-events: none; }
+    .tip b { display: block; color: var(--backdrop); font-size: .95rem; }
+    .tip[hidden] { display: none; }
+    .numbers { margin-top: 1.4rem; font-size: .9rem; overflow-x: auto; }
+    .numbers summary { cursor: pointer; color: var(--ash); width: fit-content; }
+    .numbers summary:hover { color: var(--chalk); }
+    .numbers table { border-collapse: collapse; margin-top: .9rem; width: 100%; font-variant-numeric: tabular-nums; }
+    .numbers th, .numbers td { text-align: right; padding: .45rem .5rem; border-bottom: 1px solid var(--rule); font-weight: 400; }
+    .numbers th:first-child, .numbers td:first-child { text-align: left; padding-left: 0; }
+    .numbers thead th { color: var(--ash); font-size: .82rem; }
+    .numbers td:nth-child(4) { color: var(--chalk); font-weight: 600; }
+    .after-chart { margin-top: clamp(2.5rem, 5vw, 4rem); }
+
+    /* ---------- Harder settings: switcher ---------- */
+    .switch { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); column-gap: clamp(1.5rem, 4.5vw, 4rem); row-gap: 1.25rem; align-items: start; }
+    .switch-list { display: flex; flex-direction: column; border-bottom: 1px solid var(--rule); }
+    .switch-tab { position: relative; text-align: left; font: inherit; color: var(--ash); background: none; border: 0; border-top: 1px solid var(--rule); padding: 1.05rem .5rem 1.05rem 1.5rem; cursor: pointer; }
+    .switch-tab::before { content: ""; position: absolute; left: .1rem; top: 1.5rem; width: .62rem; height: .62rem; border-radius: 50%; border: 1.5px solid var(--dim); }
+    .switch-tab b { display: block; font: 600 1.05rem/1.3 var(--sans); }
+    .switch-tab span { display: block; font-size: .88rem; margin-top: .25rem; }
+    .switch-tab:hover { color: var(--chalk); }
+    .switch-tab[aria-selected="true"] { color: var(--chalk); }
+    .switch-tab[aria-selected="true"]::before { background: var(--contact); border-color: var(--contact); }
+    .switch-tab[aria-selected="true"] span { color: var(--ash); }
+    .switch-panel[hidden] { display: none; }
+    html:not(.js) .switch-panel + .switch-panel { margin-top: 2.5rem; }
+    .switch-panel .prose { margin-top: 1.1rem; max-width: 44em; }
+
+    /* ---------- Citation and abstract ---------- */
+    .bib pre { font: 400 .8rem/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; color: var(--body); background: rgba(241, 239, 234, .06); border-radius: var(--radius); padding: 1.1rem 1.2rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .bib-copy { margin-top: .8rem; }
+    .abstract { margin-top: 2rem; border-top: 1px solid var(--rule); padding-top: 1.1rem; }
+    .abstract summary { cursor: pointer; color: var(--chalk); width: fit-content; font-weight: 600; font-size: .98rem; }
+    .abstract summary:hover { color: #fff; }
+    .abstract p { margin-top: .9rem; font-size: .98rem; }
+
+    .foot { margin-top: clamp(3rem, 7vw, 5.5rem); border-top: 1px solid var(--rule); padding-block: 1.75rem 2.5rem; font-size: .88rem; color: var(--ash); display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; }
+    .foot a { color: var(--ash); }
+
+    /* ---------- Small screens ---------- */
+    @media (max-width: 860px) {
+      .act-head, .stair, .switch, .compare-foot, .trial { grid-template-columns: minmax(0, 1fr); }
+      .trial .screen { max-width: 30rem; }
+      .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .stair-state { min-height: 0; }
+      .switch-list { flex-direction: row; overflow-x: auto; gap: .5rem; border: 0; padding-bottom: .25rem; scrollbar-width: none; }
+      .switch-list::-webkit-scrollbar { display: none; }
+      .switch-tab { flex: none; border: 1px solid var(--rule); border-radius: 999px; padding: .6rem 1rem; }
+      .switch-tab::before, .switch-tab span { display: none; }
+      .switch-tab b { font-size: .92rem; }
+      .switch-tab[aria-selected="true"] { background: var(--chalk); border-color: var(--chalk); color: var(--backdrop); }
+    }
+    @media (max-width: 520px) {
+      body { font-size: 1rem; }
+      .lb, .tl { font-size: .7rem; }
+      .tl--v { font-size: .8rem; }
+      .trial-read { grid-template-columns: minmax(0, 1fr); row-gap: 1.25rem; }   /* the contact map above the chart */
+      .trial-hand { display: flex; align-items: center; gap: 1rem; }
+      .trial-hand .hand-card { flex: none; width: 6.75rem; }
+      .hand-count { margin-top: 0; font-size: .95rem; }
+      .lb--g { font-size: .95rem; }
+      .lb--x { top: 99.5%; }
+      .plot { margin-bottom: 1.1rem; }
+      .lb--n { width: 1.15rem; height: 1.15rem; margin: -.575rem 0 0 -.575rem; font-size: .66rem; }
+      .meter-row { grid-template-columns: 4.9rem minmax(0, 1fr) 2.5rem; column-gap: .6rem; font-size: .88rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .cell.is-new, .hand .is-pulse .pad { animation: none; }
+      .plot .seg, .plot .jump, .plot .tick, .lb--n, .lb--r, .cell, .pp, .hand .pad, .hand .ring { transition: none; }
     }
   </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-  <!-- Scroll to top button -->
-  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
-    <i class="fas fa-chevron-up"></i>
-  </button>
+<header class="hero wrap">
+  <h1 class="title">CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement</h1>
 
-  <main id="main-content">
+  <div class="hero-meta">
+    <div class="byline">
+      <!-- TODO (optional): link a name to a homepage, e.g. <a href="https://..." target="_blank" rel="noopener">Xiangyu Zhang</a> -->
+      <p class="authors"><span>Xiangyu Zhang<sup>*,1,2</sup>,</span> <span>Zhiyuan Wu<sup>*,2</sup>,</span> <span>Aiguo Song<sup>1,<svg class="env" viewBox="0 0 16 12" aria-hidden="true" focusable="false"><rect x="1" y="1" width="14" height="10" rx="1.6"/><path d="M1.6 2.2 8 7l6.4-4.8"/></svg><span class="sr"> corresponding author</span></sup>,</span> <span>Yongqiang Zhao<sup>2</sup>,</span> <span>Xuyang Zhang<sup>2</sup>,</span> <span>Emmanouil Spyrakos-Papastavridis<sup>2</sup>,</span> <span>Jiankang Deng<sup>3</sup>,</span> <span>Shan Luo<sup>4,<svg class="env" viewBox="0 0 16 12" aria-hidden="true" focusable="false"><rect x="1" y="1" width="14" height="10" rx="1.6"/><path d="M1.6 2.2 8 7l6.4-4.8"/></svg><span class="sr"> corresponding author</span></sup></span></p>
+      <p class="affil"><span><sup>1</sup>Southeast University</span> <span><sup>2</sup>King&#39;s College London</span> <span><sup>3</sup>Imperial College London</span> <span><sup>4</sup>University of Oxford</span></p>
+      <p class="affil"><span><sup>*</sup>Equal contribution</span> <span><svg class="env" viewBox="0 0 16 12" aria-hidden="true" focusable="false"><rect x="1" y="1" width="14" height="10" rx="1.6"/><path d="M1.6 2.2 8 7l6.4-4.8"/></svg> Corresponding authors</span></p>
+    </div>
+    <p class="actions">
+      <a class="btn btn--solid" href="https://arxiv.org/abs/2612.23841" data-paper>Read the paper</a>
+      <a class="btn" href="#video">Watch the full video</a>
+      <a class="btn" href="#cite">Cite</a>
+    </p>
+  </div>
 
-  <!-- ===================== Title, authors and links ===================== -->
-  <section class="hero">
-    <div class="hero-body">
-      <div class="container is-max-desktop">
-        <div class="columns is-centered">
-          <div class="column has-text-centered">
-            <h1 class="title is-1 publication-title">CR-Grasp: Dexterous Grasp Optimization<br class="is-hidden-mobile"> via Differentiable Contact Refinement</h1>
+  <figure class="compare" data-layout>
+    <div class="compare-labels" aria-hidden="true">
+      <span class="who who--open">Open loop</span>
+      <span class="who who--cr">CR-Grasp</span>
+    </div>
+    <div class="compare-stage has-pp">
+      <video class="clip" autoplay muted loop playsinline preload="auto"
+             poster="static/images/poster_hero_wide.jpg?v=2"
+             data-wide="static/videos/hero_wide.mp4?v=2" data-wide-poster="static/images/poster_hero_wide.jpg?v=2" data-wide-still="static/images/poster_hero_wide_end.jpg?v=2"
+             data-tall="static/videos/hero_tall.mp4?v=2" data-tall-poster="static/images/poster_hero_tall.jpg?v=2" data-tall-still="static/images/poster_hero_tall_end.jpg?v=2"
+             data-current="static/videos/hero_wide.mp4?v=2"
+             aria-describedby="hero-cap">
+        <source src="static/videos/hero_wide.mp4?v=2" type="video/mp4">
+      </video>
+      <span class="who who--cr who--float" aria-hidden="true">CR-Grasp</span>
+    </div>
+  </figure>
+  <div class="compare-foot">
+    <p class="caption" id="hero-cap">Both runs start from the same planned grasp. Executed open loop, the bottle slips. CR-Grasp reads its contact sensors, regrasps and lifts it. Shown at 3&times; speed.</p>
+    <p class="lede">CR-Grasp corrects a visually planned grasp from what the hand actually touches. It runs in a closed loop on 16 on/off contact sensors, with no training, no force sensing and no retuning between hands.</p>
+  </div>
+</header>
 
-            <!-- TODO: author list in paper order. Wrap each name in <a href="HOMEPAGE" target="_blank">...</a>
-                 and add affiliation numbers as <sup>1</sup>. Remove the class "todo-text" when done. -->
-            <div class="is-size-5 publication-authors">
-              <span class="author-block">Xiangyu Zhang,</span>
-              <span class="author-block todo-text">co-authors,</span>
-              <span class="author-block">Shan Luo</span>
-            </div>
-            <div class="is-size-6 publication-authors publication-affiliations">
-              <span class="author-block todo-text">affiliations</span>
-            </div>
+<main id="main">
 
-            <div class="column has-text-centered">
-              <div class="publication-links">
-                <!-- TODO: replace ARXIV_ID once the preprint is online -->
-                <span class="link-block">
-                  <a href="https://arxiv.org/pdf/ARXIV_ID" target="_blank" class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon"><i class="fas fa-file-pdf"></i></span>
-                    <span>Paper</span>
-                  </a>
-                </span>
-                <span class="link-block">
-                  <a href="https://arxiv.org/abs/ARXIV_ID" target="_blank" class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon"><i class="ai ai-arxiv"></i></span>
-                    <span>arXiv</span>
-                  </a>
-                </span>
-                <span class="link-block">
-                  <a href="#video" class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon"><i class="fas fa-video"></i></span>
-                    <span>Video</span>
-                  </a>
-                </span>
-                <!-- Uncomment if the code is released
-                <span class="link-block">
-                  <a href="https://github.com/YOUR_GITHUB_USERNAME/CR-Grasp" target="_blank" class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon"><i class="fab fa-github"></i></span>
-                    <span>Code</span>
-                  </a>
-                </span>
-                -->
-              </div>
-            </div>
-          </div>
-        </div>
+  <!-- ============================ The idea ============================ -->
+  <section class="act wrap" id="idea" aria-labelledby="idea-h">
+    <div class="act-head">
+      <h2 class="statement" id="idea-h">Vision plans the grasp.<br>Contact decides it.</h2>
+      <div class="prose">
+        <p>A grasp planner sees the object once, before the hand touches it. Depth noise, occlusion, calibration drift or a nudged object can put the fingers somewhere other than planned, and open-loop execution has no way to notice.</p>
+        <p>Binary contact sensors only say touching or not touching. A stability objective built on them jumps whenever a contact is made or lost, so it has no gradient to follow. CR-Grasp holds the readings fixed for one iteration. The positions and normals of the touching sensors then vary smoothly with the wrist pose and the joint angles through forward kinematics, and the grasp can be optimized toward force closure. The hand regrasps, reads its contacts again and repeats, up to three times.</p>
       </div>
     </div>
-  </section>
 
-  <!-- ===================== Teaser ===================== -->
-  <section class="hero teaser">
-    <div class="container is-max-desktop">
-      <div class="hero-body">
-        <div class="video-frame">
-          <video id="teaser" poster="static/images/poster_teaser.jpg" autoplay muted loop playsinline preload="auto">
-            <source src="static/videos/teaser.mp4" type="video/mp4">
-          </video>
-        </div>
-        <h2 class="subtitle has-text-centered is-size-6 mt-4">
-          Both runs start from the same planned grasp. Executed open loop, the bottle slips.
-          CR-Grasp reads the binary contact sensors, refines the grasp and lifts the bottle (3&times; speed).
-        </h2>
-
-        <div class="columns is-centered mt-5">
-          <div class="column is-4">
-            <div class="highlight-box">
-              <div class="highlight-number">+34.7 to +39.3</div>
-              <div class="highlight-label">percentage points in success rate over open-loop execution, across three grasp planners</div>
-            </div>
-          </div>
-          <div class="column is-4">
-            <div class="highlight-box">
-              <div class="highlight-number">55.7% &rarr; 90.0%</div>
-              <div class="highlight-label">success rate on a second hand (Allegro Hand), without retuning</div>
-            </div>
-          </div>
-          <div class="column is-4">
-            <div class="highlight-box">
-              <div class="highlight-number">54.4% &rarr; 86.7%</div>
-              <div class="highlight-label">success rate in confined spaces, where the hand cannot retreat</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== Abstract ===================== -->
-  <section class="section hero is-light">
-    <div class="container is-max-desktop">
-      <div class="columns is-centered has-text-centered">
-        <div class="column is-four-fifths">
-          <h2 class="title is-3">Abstract</h2>
-          <div class="content has-text-justified">
-            <p>
-              Recent dexterous grasp planners can predict diverse grasp poses from visual observations. However, perception errors or object motion can lead to a mismatch between planned grasps and actual hand-object contacts. Existing refinement methods use contact feedback during execution, but they do not optimize the grasp pose, require retraining for different hands and sensor layouts, or are limited to predefined contact features or two-finger grasps. To address these limitations, we propose CR-Grasp, a training-free dexterous grasp optimization framework that refines grasp poses using contact feedback during execution. By fixing the binary contact readings within each refinement iteration, CR-Grasp obtains a differentiable contact-based objective through forward kinematics and optimizes the wrist pose and finger joint angles toward force closure. A closed-loop grasping system then executes the optimized grasp and repeats the optimization with updated contacts. Real-robot experiments show that CR-Grasp improves the average success rate over open-loop execution by 34.7 to 39.3 percentage points across three grasp planners, compared with at most 9.3 for a force-regulation baseline with the same sensing. Without retuning, it also raises the success rate on a second dexterous hand from 55.7% to 90.0%, paving the way for reliable dexterous grasping with binary contact sensing.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== Key idea ===================== -->
-  <section class="section">
-    <div class="container is-max-desktop">
-      <h2 class="title is-3 has-text-centered">Key idea</h2>
-      <figure class="paper-figure">
-        <img src="static/images/fig1_concept.jpg" alt="An initial grasp with two contacts is refined over three iterations into a stable grasp with ten contacts" loading="lazy">
-        <figcaption class="figure-caption">
-          CR-Grasp refines a visually planned grasp using the contacts observed during execution. The initial grasp from an upstream planner forms two contacts and fails when executed alone. CR-Grasp reads the binary contact sensors, optimizes the grasp from the observed contact positions and normals, and regrasps the object, up to three times. The number of contacts grows from 2 to 10. With T(R,O) Grasp as the planner, the average success rate over ten objects rises from 54.0% to 88.7%.
-        </figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <!-- ===================== Method ===================== -->
-  <section class="section hero is-light" id="method">
-    <div class="container is-max-desktop">
-      <h2 class="title is-3 has-text-centered">How CR-Grasp works</h2>
-      <div class="columns is-vcentered">
-        <div class="column is-5">
-          <div class="content lead">
-            <p>
-              Binary contact sensors only report whether each sensor touches the object. The readings switch as contacts are made or lost, so a contact-based stability objective jumps whenever the contact set changes, and no gradient can be taken across these jumps.
-            </p>
-            <p>
-              CR-Grasp holds the readings fixed within each refinement iteration. The positions and normals of the sensors in contact then follow from the wrist pose and finger joint angles through forward kinematics, so the grasp can be optimized with gradients toward force closure. The hand re-executes the optimized grasp, reads the new contacts and starts the next iteration.
-            </p>
-          </div>
-        </div>
-        <div class="column is-7">
-          <figure class="paper-figure">
-            <img src="static/images/fig2_problem.png" alt="Problem formulation: contact matrix from forward kinematics and a piecewise continuous objective" loading="lazy">
-            <figcaption class="figure-caption">
-              (a) Grasp configuration and binary contact sensors. (b) Forward kinematics gives each sensor's position and normal, and the readings zero out the sensors not in contact. (c) The objective is continuous between contact changes. Each iteration (arrows 1 to 3) descends within one segment, and re-executing the grasp moves it to the next.
-            </figcaption>
-          </figure>
-        </div>
+    <figure class="stair" id="stair">
+      <div class="plot">
+        <svg viewBox="0 0 700 420" aria-hidden="true" focusable="false">
+          <path class="axis" d="M64 366V40M64 366H660"/>
+          <path class="axis" d="M59 50l5-12 5 12M650 361l12 5-12 5"/>
+          <path class="guide" d="M112 104V366M500 334V366"/>
+          <path class="seg is-on" id="seg1" d="M112 92C156 118 206 142 251 158"/>
+          <path class="jump" id="jump1" d="M251 158V206"/>
+          <path class="seg is-on" id="seg2" d="M251 206C302 226 360 242 411 252"/>
+          <path class="jump" id="jump2" d="M411 252V286"/>
+          <path class="seg is-on" id="seg3" d="M411 286C443 304 471 318 500 322"/>
+          <path class="seg" d="M500 322C531 326 567 310 596 284"/>
+          <g id="ticks"></g>
+          <circle class="start" cx="112" cy="92" r="3.5"/>
+          <circle class="open" cx="251" cy="158" r="4.5"/><circle class="start" cx="251" cy="206" r="3.5"/>
+          <circle class="open" cx="411" cy="252" r="4.5"/><circle class="start" cx="411" cy="286" r="3.5"/>
+          <circle id="grasp-halo" cx="500" cy="322" r="13"/>
+          <circle id="grasp" cx="500" cy="322" r="7"/>
+        </svg>
+        <span class="lb lb--y">Objective (lower is better)</span>
+        <span class="lb lb--x">grasp configuration</span>
+        <span class="lb lb--g" style="left:16%"><i class="v">g</i><sub>0</sub></span>
+        <span class="lb lb--g" style="left:71.43%"><i class="v">g</i>*</span>
+        <span class="lb lb--r" id="lr1" style="left:34.5%;top:43.3%">regrasp</span>
+        <span class="lb lb--r" id="lr2" style="left:57.3%;top:64.8%">regrasp</span>
+        <span class="lb lb--n" id="ln1" style="left:27.6%;top:24.6%">1</span>
+        <span class="lb lb--n" id="ln2" style="left:49.2%;top:49.3%">2</span>
+        <span class="lb lb--n" id="ln3" style="left:69%;top:69.6%">3</span>
       </div>
 
-      <figure class="paper-figure mt-5">
-        <img src="static/images/fig3_framework.png" alt="Overview of the CR-Grasp framework: robot system and refinement iterations" loading="lazy">
-        <figcaption class="figure-caption">
-          Overview of CR-Grasp. (a) Robot system: the target object is segmented and completed from an RGB-D view, an upstream planner proposes the initial grasp, and forward kinematics turns the binary readings into a contact matrix. (b) Each refinement iteration takes 10 Adam steps on an objective that combines a contact wrench term, a regularization term toward the initial grasp and a visual proximity term. The optimized grasp is executed and the contacts are updated. In this example, the number of contacts grows from 3 to 6, 8 and 11 before the object is lifted.
-        </figcaption>
-      </figure>
-    </div>
+      <div class="readout">
+        <p class="readout-title">Contact readings</p>
+        <div class="cells" aria-hidden="true">
+          <div class="cells-group">
+            <div class="cells-row">
+              <span class="cells-finger"><i class="cell"></i><i class="cell"></i><i class="cell"></i></span>
+              <span class="cells-finger"><i class="cell"></i><i class="cell"></i><i class="cell"></i></span>
+              <span class="cells-finger"><i class="cell"></i><i class="cell"></i><i class="cell"></i></span>
+              <span class="cells-finger"><i class="cell"></i><i class="cell"></i><i class="cell"></i></span>
+            </div>
+            <span class="cells-name">fingers</span>
+          </div>
+          <div class="cells-group">
+            <div class="cells-row">
+              <span class="cells-finger"><i class="cell"></i><i class="cell"></i><i class="cell"></i><i class="cell"></i></span>
+            </div>
+            <span class="cells-name">palm</span>
+          </div>
+        </div>
+        <p class="readout-count"><b class="nc">8</b> of 16 sensors in contact</p>
+        <p class="stair-state" aria-live="polite">Within an iteration the readings are fixed and the objective is smooth, so ten gradient steps move the grasp downhill. Each regrasp brings new readings and a new smooth segment, until the refined grasp <i class="v">g</i>* is executed and the object is lifted.</p>
+        <div class="stair-nav" hidden>
+          <button class="stair-step" type="button" data-step="0">Planned grasp</button>
+          <button class="stair-step" type="button" data-step="1">Iteration 1</button>
+          <button class="stair-step" type="button" data-step="2">Iteration 2</button>
+          <button class="stair-step" type="button" data-step="3">Iteration 3</button>
+          <button class="stair-replay" type="button">Replay</button>
+        </div>
+      </div>
+      <figcaption class="caption stair-caption">Schematic of the objective during refinement. The contact readings shown are illustrative.</figcaption>
+    </figure>
+
+    <figure class="sheet">
+      <a class="sheet-paper" href="static/images/fig3_framework.webp?v=2" target="_blank" rel="noopener" title="Open the figure at full size">
+        <img src="static/images/fig3_framework.webp?v=2" width="3051" height="1578" loading="lazy" alt="Overview of the CR-Grasp framework. Left, the robot system: an RGB-D camera, a Franka arm and a LEAP Hand with 16 binary sensors, with visual and kinematic processing. Right, the refinement loop: three iterations of optimization on a contact wrench term, a regularization term and a visual proximity term, with the contacts growing from 3 to 6, 8 and 11 before the lift.">
+      </a>
+      <figcaption class="caption">The full pipeline, Fig. 3 of the paper. (a) The object is segmented and completed from one RGB-D view, an upstream planner proposes the initial grasp, and forward kinematics turns the binary readings into a contact matrix. (b) Each iteration takes ten Adam steps on an objective with three terms, a contact wrench term, a regularization term toward the initial grasp and a visual proximity term, and then executes the result.</figcaption>
+    </figure>
   </section>
 
-  <!-- ===================== One trial ===================== -->
-  <section class="section">
-    <div class="container is-max-desktop">
-      <h2 class="title is-3 has-text-centered">One trial, step by step</h2>
-      <div class="video-frame">
-        <video class="play-when-visible" poster="static/images/poster_trial_wineglass.jpg" muted loop playsinline preload="none">
-          <source src="static/videos/trial_wineglass.mp4" type="video/mp4">
+  <!-- ============================ One trial ============================ -->
+  <section class="act wrap" id="trial" aria-labelledby="trial-h">
+    <div class="act-head">
+      <h2 class="statement" id="trial-h">One grasp, from first touch to lift</h2>
+      <div class="prose">
+        <p>A plastic wine glass is specular, which makes it hard for a depth camera. The planned grasp touches it with 3 of the 16 sensors. Each regrasp brings more sensors into contact while the objective falls, and after the third iteration the hand lifts the glass.</p>
+        <p>Over 30 trials on this glass, success rises from 60.0% open loop to 96.7% with CR-Grasp.</p>
+      </div>
+    </div>
+
+    <figure class="trial" id="trial-fig">
+      <div class="screen has-pp">
+        <video class="clip" controls muted loop playsinline preload="none"
+               poster="static/images/poster_trial.jpg?v=3" data-still="static/images/poster_trial_end.jpg?v=3"
+               aria-label="A complete trial on a transparent plastic wine glass. The hand closes on the planned grasp, regrasps three times and lifts the glass.">
+          <source src="static/videos/trial.mp4?v=3" type="video/mp4">
         </video>
       </div>
-      <p class="figure-caption has-text-centered">A complete trial on a transparent plastic wine glass (3&times; speed).</p>
-      <figure class="paper-figure mt-5">
-        <img src="static/images/fig6_wineglass.jpg" alt="Key frames, contact maps, contact count and objective over the three refinement iterations" loading="lazy">
-        <figcaption class="figure-caption">
-          Key frames of the same trial, with the binary readings of all 16 sensors over time. The number of sensors in contact grows from 3 to 8 over three refinement iterations while the objective falls from 2.63 to 1.18, and the hand then lifts the glass.
-        </figcaption>
+
+      <div class="trial-panel">
+        <div class="trial-nav" role="group" aria-label="Jump to a stage of the trial" hidden>
+          <button class="stair-step" type="button" data-t="0">Planned grasp</button>
+          <button class="stair-step" type="button" data-t="5.5">Iteration 1</button>
+          <button class="stair-step" type="button" data-t="9.1">Iteration 2</button>
+          <button class="stair-step" type="button" data-t="12.5">Iteration 3</button>
+          <button class="stair-step" type="button" data-t="17.2">Lift</button>
+        </div>
+        <p class="trial-status">After three iterations, 8 of the 16 sensors are in contact and the objective has fallen from 2.63 to 1.18. The hand lifts the glass.</p>
+
+        <div class="trial-read">
+          <div class="trial-hand">
+            <div class="hand-card">
+              <svg class="hand" viewBox="-16.5 -16.5 213.3 234.6" role="img" aria-labelledby="hand-count">
+                <rect class="part" x="132.4" y="53.2" width="28.6" height="71.6" rx="14.3" transform="rotate(31.3 146.7 89)"/>
+                <rect class="part" x="2.9" y="0" width="33.2" height="104.2" rx="16.6"/>
+                <rect class="part" x="41.8" y="0" width="33.2" height="104.2" rx="16.6"/>
+                <rect class="part" x="80.8" y="0" width="33.2" height="104.2" rx="16.6"/>
+                <rect class="part" x="0" y="84.2" width="134.6" height="117.4" rx="14.3"/>
+                <g class="fsr" transform="rotate(31.3 156.9 72.2)"><ellipse class="ring" cx="156.9" cy="72.2" rx="15.5" ry="17.2"/><ellipse class="pad" cx="156.9" cy="72.2" rx="9.2" ry="10.9"/></g>
+                <g class="fsr is-on" transform="rotate(31.3 147.2 88.2)"><ellipse class="ring" cx="147.2" cy="88.2" rx="15.5" ry="17.2"/><ellipse class="pad" cx="147.2" cy="88.2" rx="9.2" ry="10.9"/></g>
+                <g class="fsr is-on" transform="rotate(31.3 137.5 104.2)"><ellipse class="ring" cx="137.5" cy="104.2" rx="15.5" ry="17.2"/><ellipse class="pad" cx="137.5" cy="104.2" rx="9.2" ry="10.9"/></g>
+                <g class="fsr"><ellipse class="ring" cx="110.5" cy="144.9" rx="15.5" ry="17.2"/><ellipse class="pad" cx="110.5" cy="144.9" rx="9.2" ry="10.9"/></g>
+                <g class="fsr is-on"><ellipse class="ring" cx="97.4" cy="17.8" rx="15.5" ry="17.2"/><ellipse class="pad" cx="97.4" cy="17.8" rx="9.2" ry="10.9"/></g>
+                <g class="fsr is-on"><ellipse class="ring" cx="97.4" cy="41.8" rx="15.5" ry="17.2"/><ellipse class="pad" cx="97.4" cy="41.8" rx="9.2" ry="10.9"/></g>
+                <g class="fsr"><ellipse class="ring" cx="97.4" cy="65.9" rx="15.5" ry="17.2"/><ellipse class="pad" cx="97.4" cy="65.9" rx="9.2" ry="10.9"/></g>
+                <g class="fsr is-on is-new"><ellipse class="ring" cx="97.4" cy="116.8" rx="15.5" ry="17.2"/><ellipse class="pad" cx="97.4" cy="116.8" rx="9.2" ry="10.9"/></g>
+                <g class="fsr is-on"><ellipse class="ring" cx="58.4" cy="17.8" rx="15.5" ry="17.2"/><ellipse class="pad" cx="58.4" cy="17.8" rx="9.2" ry="10.9"/></g>
+                <g class="fsr"><ellipse class="ring" cx="58.4" cy="41.8" rx="15.5" ry="17.2"/><ellipse class="pad" cx="58.4" cy="41.8" rx="9.2" ry="10.9"/></g>
+                <g class="fsr is-on"><ellipse class="ring" cx="58.4" cy="65.9" rx="15.5" ry="17.2"/><ellipse class="pad" cx="58.4" cy="65.9" rx="9.2" ry="10.9"/></g>
+                <g class="fsr"><ellipse class="ring" cx="58.4" cy="116.8" rx="15.5" ry="17.2"/><ellipse class="pad" cx="58.4" cy="116.8" rx="9.2" ry="10.9"/></g>
+                <g class="fsr is-on is-new"><ellipse class="ring" cx="19.5" cy="17.8" rx="15.5" ry="17.2"/><ellipse class="pad" cx="19.5" cy="17.8" rx="9.2" ry="10.9"/></g>
+                <g class="fsr"><ellipse class="ring" cx="19.5" cy="41.8" rx="15.5" ry="17.2"/><ellipse class="pad" cx="19.5" cy="41.8" rx="9.2" ry="10.9"/></g>
+                <g class="fsr"><ellipse class="ring" cx="19.5" cy="65.9" rx="15.5" ry="17.2"/><ellipse class="pad" cx="19.5" cy="65.9" rx="9.2" ry="10.9"/></g>
+                <g class="fsr"><ellipse class="ring" cx="19.5" cy="116.8" rx="15.5" ry="17.2"/><ellipse class="pad" cx="19.5" cy="116.8" rx="9.2" ry="10.9"/></g>
+              </svg>
+            </div>
+            <p class="hand-count" id="hand-count"><b>8</b> of 16 in contact</p>
+          </div>
+
+          <div class="tplot">
+            <svg viewBox="0 0 440 280" aria-hidden="true" focusable="false">
+              <path class="axis" d="M46 34V226H430M42 164h4M42 102h4M42 40h4M110 226v4M238 226v4M366 226v4"/>
+              <path class="exit" d="M46 164H430"/>
+              <path class="tseg" d="M110 62.94L238 108.82"/>
+              <path class="tseg" d="M238 108.82L366 152.84"/>
+            </svg>
+            <span class="tp" style="left:25%;top:22.48%"></span>
+            <span class="tp" style="left:54.09%;top:38.86%"></span>
+            <span class="tp is-now" style="left:83.18%;top:54.59%"></span>
+            <span class="tl tl--title">Objective</span>
+            <span class="tl tl--y" style="top:80.71%">0</span>
+            <span class="tl tl--y" style="top:58.57%">1</span>
+            <span class="tl tl--y" style="top:36.43%">2</span>
+            <span class="tl tl--y" style="top:14.29%">3</span>
+            <span class="tl tl--x" style="left:25%">1</span>
+            <span class="tl tl--x" style="left:54.09%">2</span>
+            <span class="tl tl--x" style="left:83.18%">3</span>
+            <span class="tl tl--xt">iteration</span>
+            <span class="tl tl--exit">termination threshold 1.0</span>
+            <span class="tl tl--v" style="left:27.73%;top:18.55%">2.63</span>
+            <span class="tl tl--v" style="left:56.82%;top:34.94%">1.89</span>
+            <span class="tl tl--v" style="left:85.91%;top:50.66%">1.18</span>
+          </div>
+        </div>
+      </div>
+    </figure>
+
+    <ol class="steps">
+      <li>
+        <span class="g"><i>g</i><sub>0</sub></span><span class="when">planned grasp</span>
+        <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <b>3 of 16</b> in contact
+      </li>
+      <li>
+        <span class="g"><i>g</i><sub>1</sub></span><span class="when">iteration 1</span>
+        <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <b>4 of 16</b> in contact
+        <span class="obj">objective 2.63</span>
+      </li>
+      <li>
+        <span class="g"><i>g</i><sub>2</sub></span><span class="when">iteration 2</span>
+        <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <b>6 of 16</b> in contact
+        <span class="obj">objective 1.89</span>
+      </li>
+      <li>
+        <span class="g"><i>g</i>*</span><span class="when">iteration 3, then lift</span>
+        <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <b>8 of 16</b> in contact
+        <span class="obj">objective 1.18</span>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============================ Results ============================ -->
+  <section class="act wrap" id="results" aria-labelledby="results-h">
+    <div class="act-head">
+      <div>
+        <h2 class="statement" id="results-h">Success rises by 34.7 to 39.3 percentage points across three grasp planners</h2>
+        <div class="prose" style="margin-top:1.5rem">
+          <p>Each planner's grasps are executed three ways on a LEAP Hand: open loop, with JT-GFO, a force-regulation baseline that uses the same binary sensors, and with CR-Grasp.</p>
+          <p>Force regulation keeps the planned pose and gains at most 9.3 points. CR-Grasp changes the pose, so it can add contacts that the first grasp missed.</p>
+        </div>
+      </div>
+
+      <div>
+      <figure>
+        <div class="meters" id="meters">
+          <div class="meter-group">
+            <h3>T(R,O) Grasp <span>+34.7 points with CR-Grasp</span></h3>
+            <div class="meter-row" tabindex="0" data-planner="T(R,O) Grasp" data-method="Open loop" data-v="54.0"><span>Open loop</span><span class="meter-track"><i class="meter-fill" style="--v:54.0"></i></span><span class="meter-val">54.0</span></div>
+            <div class="meter-row" tabindex="0" data-planner="T(R,O) Grasp" data-method="JT-GFO" data-v="60.0" data-gain="6.0"><span>JT-GFO</span><span class="meter-track"><i class="meter-fill" style="--v:60.0"></i></span><span class="meter-val">60.0</span></div>
+            <div class="meter-row meter-row--cr" tabindex="0" data-planner="T(R,O) Grasp" data-method="CR-Grasp" data-v="88.7" data-gain="34.7"><span>CR-Grasp</span><span class="meter-track"><i class="meter-fill" style="--v:88.7"></i></span><span class="meter-val">88.7</span></div>
+          </div>
+          <div class="meter-group">
+            <h3>D(R,O) Grasp <span>+39.3 points</span></h3>
+            <div class="meter-row" tabindex="0" data-planner="D(R,O) Grasp" data-method="Open loop" data-v="47.3"><span>Open loop</span><span class="meter-track"><i class="meter-fill" style="--v:47.3"></i></span><span class="meter-val">47.3</span></div>
+            <div class="meter-row" tabindex="0" data-planner="D(R,O) Grasp" data-method="JT-GFO" data-v="56.7" data-gain="9.3"><span>JT-GFO</span><span class="meter-track"><i class="meter-fill" style="--v:56.7"></i></span><span class="meter-val">56.7</span></div>
+            <div class="meter-row meter-row--cr" tabindex="0" data-planner="D(R,O) Grasp" data-method="CR-Grasp" data-v="86.7" data-gain="39.3"><span>CR-Grasp</span><span class="meter-track"><i class="meter-fill" style="--v:86.7"></i></span><span class="meter-val">86.7</span></div>
+          </div>
+          <div class="meter-group">
+            <h3>CEDex <span>+37.7 points</span></h3>
+            <div class="meter-row" tabindex="0" data-planner="CEDex" data-method="Open loop" data-v="49.3"><span>Open loop</span><span class="meter-track"><i class="meter-fill" style="--v:49.3"></i></span><span class="meter-val">49.3</span></div>
+            <div class="meter-row" tabindex="0" data-planner="CEDex" data-method="JT-GFO" data-v="56.3" data-gain="7.0"><span>JT-GFO</span><span class="meter-track"><i class="meter-fill" style="--v:56.3"></i></span><span class="meter-val">56.3</span></div>
+            <div class="meter-row meter-row--cr" tabindex="0" data-planner="CEDex" data-method="CR-Grasp" data-v="87.0" data-gain="37.7"><span>CR-Grasp</span><span class="meter-track"><i class="meter-fill" style="--v:87.0"></i></span><span class="meter-val">87.0</span></div>
+          </div>
+          <div class="tip" id="tip" role="status" hidden></div>
+        </div>
+        <figcaption class="caption">Average grasp success rate (%) over ten objects, with 30 trials per object and method, 300 per bar.</figcaption>
       </figure>
-    </div>
-  </section>
-
-  <!-- ===================== Results ===================== -->
-  <section class="section hero is-light" id="results">
-    <div class="container is-max-desktop">
-      <h2 class="title is-3 has-text-centered">Results across three grasp planners</h2>
-      <p class="section-intro">
-        From the grasps of three upstream planners, we compare open-loop execution, JT-GFO (a force-regulation baseline with the same binary sensing) and CR-Grasp. LEAP Hand, ten objects, 30 trials per object and method.
-      </p>
-      <div class="columns is-vcentered">
-        <div class="column is-6">
-          <div class="table-container">
-            <table class="table is-fullwidth is-hoverable results-table">
-              <thead>
-                <tr><th>Planner</th><th>Open-loop</th><th>w/ JT-GFO</th><th>w/ CR-Grasp</th></tr>
-              </thead>
-              <tbody>
-                <tr><td>T(R,O) Grasp</td><td>54.0</td><td>60.0</td><td class="ours">88.7</td></tr>
-                <tr><td>D(R,O) Grasp</td><td>47.3</td><td>56.7</td><td class="ours">86.7</td></tr>
-                <tr><td>CEDex</td><td>49.3</td><td>56.3</td><td class="ours">87.0</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p class="figure-caption">Average grasping success rate (%) over the ten objects.</p>
-        </div>
-        <div class="column is-6">
-          <figure class="paper-figure">
-            <img src="static/images/fig7_gains.png" alt="Success-rate gains of CR-Grasp and JT-GFO over open-loop execution with 95% confidence intervals" loading="lazy">
-            <figcaption class="figure-caption">
-              Gain in success rate over open-loop execution, pooled over 300 trials per method and planner. Error bars are 95% confidence intervals.
-            </figcaption>
-          </figure>
-        </div>
+        <details class="numbers">
+          <summary>Show the numbers as a table</summary>
+          <table>
+            <thead><tr><th scope="col">Planner</th><th scope="col">Open loop</th><th scope="col">JT-GFO</th><th scope="col">CR-Grasp</th><th scope="col">Gain, JT-GFO</th><th scope="col">Gain, CR-Grasp</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">T(R,O) Grasp</th><td>54.0</td><td>60.0</td><td>88.7</td><td>+6.0</td><td>+34.7</td></tr>
+              <tr><th scope="row">D(R,O) Grasp</th><td>47.3</td><td>56.7</td><td>86.7</td><td>+9.3</td><td>+39.3</td></tr>
+              <tr><th scope="row">CEDex</th><td>49.3</td><td>56.3</td><td>87.0</td><td>+7.0</td><td>+37.7</td></tr>
+            </tbody>
+          </table>
+        </details>
       </div>
-      <div class="video-frame mt-4">
-        <video class="play-when-visible" poster="static/images/poster_ten_objects.jpg" muted loop playsinline preload="none">
-          <source src="static/videos/ten_objects.mp4" type="video/mp4">
+    </div>
+
+    <figure>
+      <div class="screen has-pp">
+        <video class="clip" controls muted loop playsinline preload="none" poster="static/images/poster_objects.jpg?v=2" style="aspect-ratio:1440/720"
+               aria-label="Ten simultaneous clips of the LEAP Hand grasping the ten objects of the main experiment with CR-Grasp.">
+          <source src="static/videos/objects.mp4?v=2" type="video/mp4">
         </video>
       </div>
-      <p class="figure-caption has-text-centered">Grasp refinement with the LEAP Hand on the ten objects (3&times; speed).</p>
-    </div>
+      <figcaption class="caption">The ten objects of the main experiment, from a plush toy to a transparent glass, grasped with CR-Grasp. Shown at 3&times; speed.</figcaption>
+    </figure>
   </section>
 
-  <!-- ===================== Robustness and generalization ===================== -->
-  <section class="section">
-    <div class="container is-max-widescreen">
-      <h2 class="title is-3 has-text-centered">Robustness and generalization</h2>
-      <div class="columns is-multiline">
-        <div class="column is-6">
-          <div class="exp-card">
-            <div class="video-frame">
-              <video class="play-when-visible" poster="static/images/poster_disturbance.jpg" muted loop playsinline preload="none">
-                <source src="static/videos/disturbance.mp4" type="video/mp4">
-              </video>
-            </div>
-            <h3>In-process object disturbance</h3>
-            <p>The object is rotated by hand after the second iteration. CR-Grasp continues from the new contact readings, without new visual input, and reaches nine contacts on both objects.</p>
-          </div>
+  <!-- ============================ Harder settings ============================ -->
+  <section class="act wrap" id="settings" aria-labelledby="settings-h">
+    <div class="act-head">
+      <h2 class="statement" id="settings-h">Four harder settings</h2>
+      <div class="prose">
+        <p>A different hand, an object that is moved during the grasp, an object that deforms, and a space with no room to retreat. The objective and the optimizer stay the same in all four.</p>
+      </div>
+    </div>
+
+    <div class="switch">
+      <div class="switch-list" role="tablist" aria-label="Harder settings">
+        <button class="switch-tab" role="tab" type="button" id="tab-hand" aria-controls="panel-hand" aria-selected="true"><b>A different hand</b><span>55.7% to 90.0% success</span></button>
+        <button class="switch-tab" role="tab" type="button" id="tab-moved" aria-controls="panel-moved" aria-selected="false" tabindex="-1"><b>The object is moved</b><span>refinement continues to 9 contacts</span></button>
+        <button class="switch-tab" role="tab" type="button" id="tab-soft" aria-controls="panel-soft" aria-selected="false" tabindex="-1"><b>The object deforms</b><span>deformed in 3 of 20 trials, not 19</span></button>
+        <button class="switch-tab" role="tab" type="button" id="tab-tight" aria-controls="panel-tight" aria-selected="false" tabindex="-1"><b>No room to retreat</b><span>54.4% to 86.7% success</span></button>
+      </div>
+
+      <div>
+        <div class="switch-panel" role="tabpanel" id="panel-hand" aria-labelledby="tab-hand" tabindex="0">
+          <div class="screen has-pp"><video class="clip" controls muted loop playsinline preload="none" poster="static/images/poster_allegro.jpg?v=2" style="aspect-ratio:1440/648" aria-label="Ten simultaneous clips of an Allegro Hand grasping ten objects with CR-Grasp."><source src="static/videos/allegro.mp4?v=2" type="video/mp4"></video></div>
+          <div class="prose"><p>On an Allegro Hand only the kinematic model and the calibrated sensor poses are replaced. No parameter is retuned. Average success on ten objects, five of them new, rises from <strong>55.7% to 90.0%</strong>.</p></div>
         </div>
-        <div class="column is-6">
-          <div class="exp-card">
-            <div class="video-frame">
-              <video class="play-when-visible" poster="static/images/poster_deformable.jpg" muted loop playsinline preload="none">
-                <source src="static/videos/deformable.mp4" type="video/mp4">
-              </video>
-            </div>
-            <h3>Deformable objects</h3>
-            <p>CR-Grasp stops each finger at contact. Success rate <span class="stat">55% &rarr; 90%</span> on an empty sugar box and <span class="stat">45% &rarr; 95%</span> on an empty water bottle, while the deformation rate drops from 95% to 15% and from 50% to 5% (20 trials per object).</p>
-          </div>
+        <div class="switch-panel" role="tabpanel" id="panel-moved" aria-labelledby="tab-moved" tabindex="0">
+          <div class="screen has-pp"><video class="clip" controls muted loop playsinline preload="none" poster="static/images/poster_disturbance.jpg?v=2" style="aspect-ratio:1280/720" aria-label="Refinement on a cookie box and a mustard container. A person rotates each object by hand after the second iteration and the refinement continues."><source src="static/videos/disturbance.mp4?v=2" type="video/mp4"></video></div>
+          <div class="prose"><p>With refinement extended to five iterations, we rotate the object by hand after the second one. On the cookie box the contacts drop from 7 to 4. CR-Grasp continues from the new readings, with no new camera view and no replanning, and reaches <strong>9 contacts on both objects</strong>.</p></div>
         </div>
-        <div class="column is-6">
-          <div class="exp-card">
-            <div class="video-frame">
-              <video class="play-when-visible" poster="static/images/poster_confined.jpg" muted loop playsinline preload="none">
-                <source src="static/videos/confined.mp4" type="video/mp4">
-              </video>
-            </div>
-            <h3>Confined spaces</h3>
-            <p>Between two walls 19&nbsp;cm apart, the hand cannot retreat, so CR-Grasp refines the grasp while keeping contact. Average success rate <span class="stat">54.4% &rarr; 86.7%</span> on three objects.</p>
-          </div>
+        <div class="switch-panel" role="tabpanel" id="panel-soft" aria-labelledby="tab-soft" tabindex="0">
+          <div class="screen has-pp"><video class="clip" controls muted loop playsinline preload="none" poster="static/images/poster_deformable.jpg?v=2" style="aspect-ratio:1280/732" aria-label="An empty water bottle and an empty sugar box grasped open loop, where the fingers crush them, and with CR-Grasp, where they keep their shape."><source src="static/videos/deformable.mp4?v=2" type="video/mp4"></video></div>
+          <div class="prose"><p>Open loop, the fingers close to the planned angles and deform an empty sugar box in 19 of 20 trials. CR-Grasp stops each finger at first contact and deforms it in <strong>3 of 20</strong>. Success rises from 55% to 90% on the box, and from 45% to 95% on an empty water bottle.</p></div>
         </div>
-        <div class="column is-6">
-          <div class="exp-card">
-            <div class="video-frame">
-              <video class="play-when-visible" poster="static/images/poster_allegro.jpg" muted loop playsinline preload="none">
-                <source src="static/videos/allegro.mp4" type="video/mp4">
-              </video>
-            </div>
-            <h3>A second hand: Allegro Hand</h3>
-            <p>Only the hand kinematics and the calibrated sensor poses change, and no parameter is retuned. Average success rate <span class="stat">55.7% &rarr; 90.0%</span> on ten objects, five of them new.</p>
-          </div>
+        <div class="switch-panel" role="tabpanel" id="panel-tight" aria-labelledby="tab-tight" tabindex="0">
+          <div class="screen has-pp" style="background:#0d0d0d"><video class="clip" controls muted loop playsinline preload="none" poster="static/images/poster_confined.jpg?v=2" style="aspect-ratio:1440/662" aria-label="A softball, a tea box and an oat bar box grasped between two walls, open loop and with CR-Grasp, next to a chart of the success rates."><source src="static/videos/confined.mp4?v=2" type="video/mp4"></video></div>
+          <div class="prose"><p>Between two walls 19&nbsp;cm apart there is no room to open the fingers and back off, so CR-Grasp refines the grasp while keeping contact. Average success on three objects rises from <strong>54.4% to 86.7%</strong>.</p></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===================== Figure gallery ===================== -->
-  <section class="hero is-small is-light">
-    <div class="hero-body">
-      <div class="container">
-        <h2 class="title is-3 has-text-centered">More results</h2>
-        <div id="results-carousel" class="carousel results-carousel">
-          <div class="item">
-            <img src="static/images/fig8_leap_gallery.jpg" alt="Successful grasps refined by CR-Grasp with the LEAP Hand on ten objects" loading="lazy">
-            <h2 class="subtitle has-text-centered">Successful grasps refined by CR-Grasp with the LEAP Hand on the ten objects.</h2>
-          </div>
-          <div class="item">
-            <img src="static/images/fig9_series.jpg" alt="Refinement iterations on the coffee can, cookie box and power drill" loading="lazy">
-            <h2 class="subtitle has-text-centered">Refinement iterations on the coffee can, the cookie box and the power drill, with success rate, contact count and Q1 over all trials.</h2>
-          </div>
-          <div class="item">
-            <img src="static/images/fig10_disturbance.jpg" alt="Grasp refinement under in-process object disturbances" loading="lazy">
-            <h2 class="subtitle has-text-centered">Refinement under in-process disturbances: the object is rotated by hand, and refinement continues from the new contacts.</h2>
-          </div>
-          <div class="item">
-            <img src="static/images/fig11_deformable.jpg" alt="Grasping deformable objects with and without CR-Grasp" loading="lazy">
-            <h2 class="subtitle has-text-centered">Deformable objects: open-loop execution presses into the objects, while CR-Grasp stops at contact.</h2>
-          </div>
-          <div class="item">
-            <img src="static/images/fig12_confined.jpg" alt="Grasp refinement in confined spaces between two walls" loading="lazy">
-            <h2 class="subtitle has-text-centered">Refinement in confined spaces, without opening the fingers or retreating.</h2>
-          </div>
-          <div class="item">
-            <img src="static/images/fig13_allegro.jpg" alt="Successful grasps refined by CR-Grasp with the Allegro Hand" loading="lazy">
-            <h2 class="subtitle has-text-centered">Successful grasps refined by CR-Grasp with the Allegro Hand, with the same objective, optimizer and weights.</h2>
-          </div>
-        </div>
+  <!-- ============================ Full video ============================ -->
+  <section class="act wrap" id="video" aria-labelledby="video-h">
+    <div class="act-head">
+      <h2 class="statement" id="video-h">The full video</h2>
+      <div class="prose">
+        <p>Three and a half minutes, narrated: the problem, the method and the main experiments.</p>
       </div>
+    </div>
+    <div class="screen" id="player">
+      <video controls playsinline preload="none" poster="static/images/poster_full_video.jpg?v=2" style="aspect-ratio:16/9">
+        <source src="static/videos/CR-Grasp_video.mp4?v=2" type="video/mp4">
+      </video>
     </div>
   </section>
 
-  <!-- ===================== Full video ===================== -->
-  <section class="section" id="video">
-    <div class="container is-max-desktop">
-      <h2 class="title is-3 has-text-centered">Video</h2>
-      <div class="video-frame">
-        <video controls preload="none" poster="static/images/poster_full_video.jpg">
-          <source src="static/videos/CR-Grasp_video.mp4" type="video/mp4">
-        </video>
-      </div>
-      <!-- If the video is uploaded to YouTube, replace the block above with:
-      <div class="publication-video">
-        <iframe src="https://www.youtube.com/embed/YOUTUBE_VIDEO_ID" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-      </div>
-      -->
-    </div>
-  </section>
-
-  <!-- ===================== BibTeX ===================== -->
-  <section class="section hero is-light" id="BibTeX">
-    <div class="container is-max-desktop content">
-      <div class="bibtex-header">
-        <h2 class="title">BibTeX</h2>
-        <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
-          <i class="fas fa-copy"></i>
-          <span class="copy-text">Copy</span>
-        </button>
-      </div>
-      <!-- TODO: complete the author list and the arXiv ID -->
-      <pre id="bibtex-code"><code>@article{zhang2026crgrasp,
+  <!-- ============================ Citation and abstract ============================ -->
+  <section class="act wrap" id="cite" aria-labelledby="cite-h">
+    <div class="act-head">
+      <h2 class="statement" id="cite-h">Cite the paper</h2>
+      <div class="bib">
+        <pre id="bibtex" tabindex="0">@article{zhang2026crgrasp,
   title   = {{CR-Grasp}: Dexterous Grasp Optimization via Differentiable Contact Refinement},
-  author  = {Zhang, Xiangyu and ... and Luo, Shan},
-  journal = {arXiv preprint arXiv:ARXIV_ID},
+  author  = {Zhang, Xiangyu and Wu, Zhiyuan and Song, Aiguo and Zhao, Yongqiang and Zhang, Xuyang and Spyrakos-Papastavridis, Emmanouil and Deng, Jiankang and Luo, Shan},
+  journal = {arXiv preprint arXiv:2612.23841},
   year    = {2026}
-}</code></pre>
-    </div>
-  </section>
-
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <div class="columns is-centered">
-        <div class="column is-8">
-          <div class="content">
-            <p>
-              This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-              You are free to borrow the source code of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
-              Commons Attribution-ShareAlike 4.0 International License</a>.
-            </p>
-          </div>
-        </div>
+}</pre>
+        <button class="btn bib-copy" type="button" id="bib-copy">Copy BibTeX</button>
+        <details class="abstract">
+          <summary>Read the abstract</summary>
+          <p>Recent dexterous grasp planners can predict diverse grasp poses from visual observations. However, perception errors or object motion can lead to a mismatch between planned grasps and actual hand-object contacts. Existing refinement methods use contact feedback during execution, but they do not optimize the grasp pose, require retraining for different hands and sensor layouts, or are limited to predefined contact features or two-finger grasps. To address these limitations, we propose CR-Grasp, a training-free dexterous grasp optimization framework that refines grasp poses using contact feedback during execution. By fixing the binary contact readings within each refinement iteration, CR-Grasp obtains a differentiable contact-based objective through forward kinematics and optimizes the wrist pose and finger joint angles toward force closure. A closed-loop grasping system then executes the optimized grasp and repeats the optimization with updated contacts. Real-robot experiments show that CR-Grasp improves the average success rate over open-loop execution by 34.7 to 39.3 percentage points across three grasp planners, compared with at most 9.3 for a force-regulation baseline with the same sensing. Without retuning, it also raises the success rate on a second dexterous hand from 55.7% to 90.0%, paving the way for reliable dexterous grasping with binary contact sensing.</p>
+        </details>
       </div>
     </div>
-  </footer>
+  </section>
+</main>
 
-  <!-- Play the result videos only while they are on screen -->
-  <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      var videos = document.querySelectorAll('video.play-when-visible');
-      if (!('IntersectionObserver' in window)) {
-        videos.forEach(function (v) { v.play().catch(function () {}); });
-        return;
-      }
-      var observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) { entry.target.play().catch(function () {}); }
-          else { entry.target.pause(); }
-        });
-      }, { threshold: 0.4 });
-      videos.forEach(function (v) { observer.observe(v); });
+<footer class="foot wrap">
+  <span>CR-Grasp, 2026.</span>
+  <a href="#main">Back to top</a>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+
+  /* ---- Paper link: shows "coming soon" until ARXIV_ID is replaced ---- */
+  var PLACEHOLDER = "ARXIV" + "_ID";   /* written in two parts so that a search-and-replace of the ID leaves this check alone */
+  $$("[data-paper]").forEach(function (a) {
+    if (a.getAttribute("href").indexOf(PLACEHOLDER) === -1) { a.target = "_blank"; a.rel = "noopener"; return; }
+    a.removeAttribute("href"); a.setAttribute("aria-disabled", "true"); a.classList.remove("btn--solid");
+    a.textContent = "Paper coming soon on arXiv";
+  });
+  var bib = $("#bibtex");
+  if (bib && bib.textContent.indexOf(PLACEHOLDER) !== -1) bib.textContent = bib.textContent.replace("arXiv preprint arXiv:" + PLACEHOLDER, "arXiv preprint");
+
+  /* ---- Copy BibTeX ---- */
+  var copyBtn = $("#bib-copy");
+  if (copyBtn && bib) copyBtn.addEventListener("click", function () {
+    var done = function () { copyBtn.textContent = "Copied"; setTimeout(function () { copyBtn.textContent = "Copy BibTeX"; }, 1800); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(bib.textContent).then(done, function () {});
+    else { var r = document.createRange(); r.selectNodeContents(bib); var s = getSelection(); s.removeAllRanges(); s.addRange(r); try { document.execCommand("copy"); done(); } catch (e) {} }
+  });
+
+  /* ---- Wide or stacked version of the hero clip ---- */
+  var mqTall = window.matchMedia("(max-width: 640px)");
+  /* A clip that will not start by itself (reduced motion, or autoplay refused, as in a phone's low power mode) shows its closing frame instead of its first */
+  function stillOf(v, tall) { return v.dataset.wide ? (tall ? v.dataset.tallStill : v.dataset.wideStill) : v.dataset.still; }
+  function posterFor(v, tall) {
+    return ((reduce || v.dataset.blocked) && stillOf(v, tall)) || (tall ? v.dataset.tallPoster : v.dataset.widePoster);
+  }
+  function showStill(v) {
+    var still = stillOf(v, mqTall.matches); if (!still) return;
+    v.poster = still; v.dataset.stillShown = "1"; v.dispatchEvent(new Event("stillshown"));
+  }
+  function pickSources() {
+    $$("video[data-tall]").forEach(function (v) {
+      var tall = mqTall.matches, want = tall ? v.dataset.tall : v.dataset.wide;
+      var fig = v.closest("[data-layout]");
+      if (fig) fig.classList.toggle("is-tall", tall);
+      var ratio = tall ? v.dataset.tallRatio : v.dataset.wideRatio;
+      if (ratio) v.style.aspectRatio = ratio;
+      if (v.dataset.current === want) return;
+      var wasPlaying = !v.paused || v.autoplay;
+      v.dataset.current = want; v.poster = posterFor(v, tall); v.src = want;
+      if (wasPlaying && !reduce) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
     });
-  </script>
+  }
+  pickSources();
+  if (mqTall.addEventListener) mqTall.addEventListener("change", pickSources);
 
+  /* ---- Clips play only while on screen; each has a pause button ---- */
+  var clips = $$("video.clip");
+  var ICONS = '<svg class="i-pause" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1h3v10H2zM7 1h3v10H7z"/></svg><svg class="i-play" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l8 5-8 5z"/></svg>';
+  function tryPlay(v) {
+    var p = v.play();
+    if (p && p.catch) p.catch(function (err) {
+      if (!err || err.name !== "NotAllowedError" || v.played.length || !v.paused) return;
+      /* the browser refused to start it: show the closing frame and turn the corner button into a play button */
+      v.dataset.blocked = "1"; v.dataset.userPaused = "1"; showStill(v);
+      var host = v.closest(".has-pp"), b = host && host.querySelector(".pp");
+      if (b) { b.setAttribute("aria-pressed", "true"); b.setAttribute("aria-label", "Play video"); }
+    });
+  }
+  if (reduce) {
+    clips.forEach(function (v) { v.removeAttribute("autoplay"); v.pause(); v.controls = true; showStill(v); });
+  } else {
+    clips.forEach(function (v) {
+      v.controls = false;
+      var host = v.closest(".has-pp"); if (!host) return;
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "pp"; b.innerHTML = ICONS;
+      b.setAttribute("aria-label", "Pause video"); b.setAttribute("aria-pressed", "false");
+      b.addEventListener("click", function () {
+        var paused = b.getAttribute("aria-pressed") !== "true";
+        b.setAttribute("aria-pressed", String(paused)); b.setAttribute("aria-label", paused ? "Play video" : "Pause video");
+        v.dataset.userPaused = paused ? "1" : "";
+        if (paused) v.pause(); else tryPlay(v);
+      });
+      host.appendChild(b);
+    });
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          var v = e.target;
+          if (e.isIntersecting && !v.dataset.userPaused) tryPlay(v); else v.pause();
+        });
+      }, { threshold: 0.3 });
+      clips.forEach(function (v) { io.observe(v); });
+    } else clips.forEach(tryPlay);
+  }
+
+  /* ---- Full video: one large play button over the poster ---- */
+  (function () {
+    var host = $("#player"); if (!host) return;
+    var v = $("video", host), b = document.createElement("button");
+    b.type = "button"; b.className = "bigplay"; b.setAttribute("aria-label", "Play the full video, 3 minutes 38 seconds, with sound");
+    b.innerHTML = '<span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 0.5l9.5 5.5L2 11.5z"/></svg></span>';
+    v.controls = false; host.appendChild(b);
+    b.addEventListener("click", function () { b.remove(); v.controls = true; tryPlay(v); v.focus(); });
+  })();
+
+  /* ---- The idea: objective diagram ---- */
+  (function () {
+    var fig = $("#stair"); if (!fig) return;
+    var svg = $("svg", fig), dot = $("#grasp", fig), halo = $("#grasp-halo", fig), ticksG = $("#ticks", fig);
+    var segs = [1, 2, 3].map(function (k) { return $("#seg" + k, fig); });
+    var jumps = [$("#jump1", fig), $("#jump2", fig)], jumpLabels = [$("#lr1", fig), $("#lr2", fig)];
+    var badges = [1, 2, 3].map(function (k) { return $("#ln" + k, fig); });
+    var cells = $$(".cell", fig), nc = $(".nc", fig), stateEl = $(".stair-state", fig);
+    var nav = $(".stair-nav", fig), stepBtns = $$(".stair-step", fig);
+    if (!svg || !segs[0].getTotalLength) return;
+
+    var READ = [[0, 3, 6], [0, 3, 6], [0, 1, 3, 4, 6, 7], [0, 1, 3, 4, 6, 7, 12, 13]];
+    var G0 = '<i class="v">g</i><sub>0</sub>', GS = '<i class="v">g</i>*';
+    var TEXT = [
+      "The planned grasp " + G0 + " is executed. Three sensors report contact.",
+      "Iteration 1. With the readings held fixed, the objective is smooth, and ten gradient steps move the grasp downhill.",
+      "Iteration 2. The new readings are held fixed for ten more gradient steps.",
+      "Iteration 3. Ten more steps reach the refined grasp " + GS + ". It is executed and the object is lifted."
+    ];
+    var REGRASP = [
+      "Regrasp. The hand opens, retreats and closes again. Six sensors now report contact.",
+      "Regrasp. Eight sensors now report contact."
+    ];
+    var N = 10, lens = segs.map(function (p) { return p.getTotalLength(); });
+    var ticks = segs.map(function (p, k) {
+      var arr = [];
+      for (var i = 1; i <= N; i++) {
+        var pt = p.getPointAtLength(lens[k] * i / N), c = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+        c.setAttribute("class", "tick"); c.setAttribute("cx", pt.x); c.setAttribute("cy", pt.y); c.setAttribute("r", 1.9);
+        ticksG.appendChild(c); arr.push(c);
+      }
+      return arr;
+    });
+    function place(x, y) { dot.setAttribute("cx", x); dot.setAttribute("cy", y); halo.setAttribute("cx", x); halo.setAttribute("cy", y); }
+    function readings(state, pulse) {
+      var on = READ[state];
+      cells.forEach(function (c, i) {
+        var want = on.indexOf(i) !== -1, was = c.classList.contains("is-on");
+        c.classList.toggle("is-on", want); c.classList.remove("is-new");
+        if (pulse && want && !was) { void c.offsetWidth; c.classList.add("is-new"); }
+      });
+      nc.textContent = on.length;
+    }
+    /* state 0..3, t in [0,1] = how far along the current iteration's descent */
+    function draw(state, t) {
+      segs.forEach(function (p, k) { p.classList.toggle("is-on", k < state); });
+      badges.forEach(function (b, k) { b.classList.toggle("is-on", k === state - 1); });
+      ticks.forEach(function (arr, k) {
+        arr.forEach(function (c, i) { c.classList.toggle("is-on", k < state - 1 || (k === state - 1 && (i + 1) / N <= t + 1e-6)); });
+      });
+      jumps.forEach(function (j, k) { j.classList.toggle("is-on", false); });
+      jumpLabels.forEach(function (l) { l.classList.remove("is-on"); });
+      var pt = state === 0 ? segs[0].getPointAtLength(0) : segs[state - 1].getPointAtLength(lens[state - 1] * t);
+      place(pt.x, pt.y);
+      stepBtns.forEach(function (b) { b.setAttribute("aria-pressed", String(+b.dataset.step === state)); });
+    }
+    function show(state) { readings(state, false); draw(state, state === 0 ? 0 : 1); stateEl.innerHTML = TEXT[state]; }
+
+    var run = 0;
+    function wait(ms, id) { return new Promise(function (res) { setTimeout(function () { res(run === id); }, ms); }); }
+    function tween(ms, id, fn) {
+      return new Promise(function (res) {
+        var t0 = null;
+        function frame(now) {
+          if (run !== id) return res(false);
+          if (t0 === null) t0 = now;
+          var t = Math.min(1, (now - t0) / ms); fn(t);
+          if (t < 1) requestAnimationFrame(frame); else res(true);
+        }
+        requestAnimationFrame(frame);
+      });
+    }
+    var ease = function (t) { return t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2; };
+    async function play() {
+      var id = ++run;
+      show(0);
+      if (!(await wait(1400, id))) return;
+      for (var k = 1; k <= 3; k++) {
+        stateEl.innerHTML = TEXT[k]; draw(k, 0);
+        if (!(await wait(500, id))) return;
+        if (!(await tween(1700, id, function (t) { draw(k, ease(t)); }))) return;
+        if (!(await wait(k === 3 ? 0 : 900, id))) return;
+        if (k < 3) {
+          var a = segs[k - 1].getPointAtLength(lens[k - 1]), b = segs[k].getPointAtLength(0);
+          jumps[k - 1].classList.add("is-on"); jumpLabels[k - 1].classList.add("is-on");
+          stateEl.innerHTML = REGRASP[k - 1]; readings(k + 1, true);
+          if (!(await tween(650, id, function (t) { place(a.x + (b.x - a.x) * ease(t), a.y + (b.y - a.y) * ease(t)); }))) return;
+          if (!(await wait(1500, id))) return;
+        }
+      }
+    }
+
+    nav.hidden = false;
+    stepBtns.forEach(function (b) { b.addEventListener("click", function () { run++; show(+b.dataset.step); }); });
+    $(".stair-replay", fig).addEventListener("click", function () { if (reduce) { run++; show(3); } else play(); });
+    if (reduce || !("IntersectionObserver" in window)) { show(3); return; }
+    show(0);
+    var seen = new IntersectionObserver(function (entries) {
+      if (entries[0].isIntersecting) { seen.disconnect(); play(); }
+    }, { threshold: 0.6 });
+    seen.observe($(".plot", fig));
+  })();
+
+  /* ---- One trial: the panel follows the clip, and the stage buttons seek in it ---- */
+  (function () {
+    var fig = $("#trial-fig"); if (!fig) return;
+    var v = $("video", fig), nav = $(".trial-nav", fig), btns = $$("button", nav);
+    var statusEl = $(".trial-status", fig), countEl = $(".hand-count", fig);
+    var pads = $$(".fsr", fig), pts = $$(".tp", fig), segs = $$(".tseg", fig), vals = $$(".tl--v", fig);
+    if (!v || pads.length !== 16 || !segs[0].getTotalLength) return;
+
+    /* Times in seconds of the clip. Sensor numbers: thumb 0-3, index 4-7, middle 8-11, ring 12-15, fingertip first. */
+    var END = 20.6, FADE = 0.35;
+    var STAGE = btns.map(function (b) { return +b.dataset.t; });
+    var STATUS = [
+      [0, "Approach and close on the planned grasp."],
+      [5.5, "Read the contacts, then take ten gradient steps."],
+      [6.5, "Regrasp: open, retreat and execute the refined grasp."],
+      [9.1, "Read the contacts and check the threshold. Ten more gradient steps."],
+      [9.8, "Regrasp: open, retreat and execute the refined grasp."],
+      [12.5, "Read the contacts and check the threshold. Ten more gradient steps."],
+      [13.3, "Regrasp: open, retreat and execute the refined grasp."],
+      [15.9, "Read the contacts. The limit of three iterations is reached."],
+      [17.2, "The limit of three iterations is reached. The hand lifts the glass."]
+    ];
+    var READ = [[5.6, [1, 4, 5]], [9.4, [1, 2, 4, 5]], [12.8, [1, 2, 4, 5, 8, 10]], [16.3, [1, 2, 4, 5, 7, 8, 10, 12]]];
+    var POINT = [9.7, 13.1, 16.5];
+    var STATUS_T = STATUS.map(function (x) { return x[0]; }), READ_T = READ.map(function (x) { return x[0]; });
+    function last(times, t) { var k = -1; for (var i = 0; i < times.length; i++) if (t >= times[i]) k = i; return k; }
+
+    var lens = segs.map(function (p) { return p.getTotalLength(); });
+    segs.forEach(function (p, k) { p.style.strokeDasharray = lens[k]; });
+    var shown = { stage: -9, status: -9, read: -9 };
+    function render(t, live) {
+      var st = last(STAGE, t), su = last(STATUS_T, t), r = last(READ_T, t), now = last(POINT, t);
+      if (st !== shown.stage) { btns.forEach(function (b, i) { b.setAttribute("aria-pressed", String(i === st)); }); shown.stage = st; }
+      if (su !== shown.status) { statusEl.textContent = STATUS[su][1]; shown.status = su; }
+      if (r !== shown.read) {
+        var on = r < 0 ? [] : READ[r][1], before = r < 1 ? [] : READ[r - 1][1], step = live && r === shown.read + 1;
+        pads.forEach(function (g, i) {
+          var isOn = on.indexOf(i) !== -1, isNew = isOn && before.indexOf(i) === -1;
+          g.classList.toggle("is-on", isOn); g.classList.toggle("is-new", isNew && r > 0); g.classList.remove("is-pulse");
+          if (step && isNew) { void g.getBoundingClientRect(); g.classList.add("is-pulse"); }
+        });
+        if (r < 0) countEl.textContent = "No reading yet"; else countEl.innerHTML = "<b>" + on.length + "</b> of 16 in contact";
+        shown.read = r;
+      }
+      POINT.forEach(function (tp, k) {
+        var p = Math.max(0, Math.min(1, (t - tp) / FADE));
+        pts[k].style.opacity = p; vals[k].style.opacity = p; pts[k].classList.toggle("is-now", k === now);
+        if (k > 0) segs[k - 1].style.strokeDashoffset = lens[k - 1] * (1 - p);
+      });
+    }
+    /* until it is started, a clip that shows its closing frame gets the closing state of the panel */
+    var started = false;
+    function time() { return (v.dataset.stillShown && !started) ? END : v.currentTime; }
+
+    var raf = 0;
+    function loop() { render(time(), true); raf = v.paused || v.ended ? 0 : requestAnimationFrame(loop); }
+    v.addEventListener("play", function () { started = true; if (!raf) raf = requestAnimationFrame(loop); });
+    ["pause", "seeked", "timeupdate", "loadedmetadata", "stillshown"].forEach(function (name) {
+      v.addEventListener(name, function () { if (!raf) render(time(), false); });
+    });
+    btns.forEach(function (b, i) {
+      b.addEventListener("click", function () {
+        var pp = $(".pp", fig);
+        if (pp) { pp.setAttribute("aria-pressed", "false"); pp.setAttribute("aria-label", "Pause video"); }
+        v.dataset.userPaused = ""; started = true;
+        var t = STAGE[i] + 0.02, seek = function () { v.currentTime = t; };
+        seek(); if (v.readyState < 1) v.addEventListener("loadedmetadata", seek, { once: true });
+        tryPlay(v);
+        if (!raf) render(t, false);
+      });
+    });
+    nav.hidden = false;
+    render(time(), false);
+  })();
+
+  /* ---- Results chart: hover and focus readout ---- */
+  (function () {
+    var box = $("#meters"), tip = $("#tip"); if (!box || !tip) return;
+    function show(row) {
+      var gain = row.dataset.gain, strong = document.createElement("b"), rest = document.createElement("span");
+      strong.textContent = row.dataset.v + "% success";
+      rest.textContent = row.dataset.method + " with " + row.dataset.planner + (gain ? ", " + gain + " points above open loop." : ", the planned grasp executed as is.");
+      tip.textContent = ""; tip.appendChild(strong); tip.appendChild(rest); tip.hidden = false;
+      var r = row.getBoundingClientRect(), b = box.getBoundingClientRect(), fill = $(".meter-fill", row).getBoundingClientRect();
+      var x = Math.min(Math.max(0, fill.right - b.left - tip.offsetWidth / 2), b.width - tip.offsetWidth);
+      tip.style.transform = "translate(" + x + "px," + (r.top - b.top - tip.offsetHeight - 6) + "px)";
+      box.classList.add("is-hot"); $$(".meter-row", box).forEach(function (o) { o.classList.toggle("is-hot", o === row); });
+    }
+    function hide() { tip.hidden = true; box.classList.remove("is-hot"); }
+    $$(".meter-row", box).forEach(function (row) {
+      row.addEventListener("pointerenter", function () { show(row); });
+      row.addEventListener("pointerleave", hide);
+      row.addEventListener("focus", function () { show(row); });
+      row.addEventListener("blur", hide);
+    });
+  })();
+
+  /* ---- Harder settings: tabs ---- */
+  (function () {
+    var tabs = $$(".switch-tab"); if (!tabs.length) return;
+    tabs.forEach(function (t) { document.getElementById(t.getAttribute("aria-controls")).hidden = t.getAttribute("aria-selected") !== "true"; });
+    function select(tab, focus) {
+      tabs.forEach(function (t) {
+        var on = t === tab, panel = document.getElementById(t.getAttribute("aria-controls"));
+        t.setAttribute("aria-selected", String(on)); t.tabIndex = on ? 0 : -1; panel.hidden = !on;
+        if (!on) { var v = $("video", panel); if (v) v.pause(); }
+      });
+      if (focus) tab.focus();
+      if (tab.scrollIntoView && tab.parentNode.scrollWidth > tab.parentNode.clientWidth) tab.scrollIntoView({ block: "nearest", inline: "center" });
+    }
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener("click", function () { select(tab, false); });
+      tab.addEventListener("keydown", function (e) {
+        var d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+        if (e.key === "Home") { e.preventDefault(); select(tabs[0], true); }
+        else if (e.key === "End") { e.preventDefault(); select(tabs[tabs.length - 1], true); }
+        else if (d) { e.preventDefault(); select(tabs[(i + d + tabs.length) % tabs.length], true); }
+      });
+    });
+  })();
+})();
+</script>
 </body>
 </html>
