@@ -106,6 +106,7 @@
       --off: #dcdde1;        /* a sensor that is not in contact */
       --contact: #d66a16;    /* a sensor in contact; CR-Grasp */
       --context: #909196;    /* open loop and the baseline in the chart */
+      --key: #c4262e;        /* "Contact Refinement" in the title */
       --screen: #0d0d0d;     /* the black cloth behind the robot, and the videos' own background */
       --serif: "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif;
       --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
@@ -144,6 +145,7 @@
     /* ---------- Hero ---------- */
     .hero { padding-top: clamp(2rem, 4.2vw, 3.25rem); }
     .title { font: 600 clamp(2.15rem, 5.1vw, 3.9rem)/1.06 var(--serif); letter-spacing: -.018em; color: var(--ink); max-width: 20em; text-wrap: balance; }
+    .title-key { color: var(--key); }
     /* authors on top, affiliations on one line, then the notes beside the buttons */
     .hero-meta { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 2.5rem; row-gap: .45rem; align-items: center; margin-top: clamp(1.2rem, 2.4vw, 1.75rem); }
     .hero-meta .authors { grid-column: 1 / -1; font-size: 1.14rem; line-height: 1.6; text-wrap: balance; margin-bottom: .15rem; }
@@ -256,6 +258,8 @@
     .sheet { margin-top: clamp(2.5rem, 5.5vw, 4.5rem); }
     .sheet-paper { display: block; background: #fff; border-radius: var(--radius); padding: clamp(.6rem, 2vw, 1.75rem); box-shadow: 0 0 0 1px var(--rule); }
     .sheet-paper img { width: 100%; height: auto; }
+    .sheet-paper picture { display: block; }
+    .sheet--setup { margin-top: 0; }
 
     /* ---------- One trial ---------- */
     .trial { display: grid; grid-template-columns: minmax(0, 46fr) minmax(0, 54fr); column-gap: clamp(1.75rem, 4.5vw, 4rem); row-gap: 1.5rem; align-items: center; }
@@ -395,7 +399,7 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="hero wrap">
-  <h1 class="title">CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement</h1>
+  <h1 class="title">CR-Grasp: Dexterous Grasp Optimization via Differentiable <span class="title-key">Contact Refinement</span></h1>
 
   <div class="hero-meta">
     <!-- TODO (optional): link a name to a homepage, e.g. <a href="https://..." target="_blank" rel="noopener">Xiangyu Zhang</a> -->
@@ -405,8 +409,8 @@
       <p class="affil"><span><sup>*</sup>Equal contribution</span> <span><svg class="env" viewBox="0 0 16 12" aria-hidden="true" focusable="false"><rect x="1" y="1" width="14" height="10" rx="1.6"/><path d="M1.6 2.2 8 7l6.4-4.8"/></svg> Corresponding authors</span></p>
     </div>
     <p class="actions">
-      <a class="btn btn--solid" href="https://arxiv.org/abs/2612.23841" data-paper>Read the paper</a>
-      <a class="btn" href="#video">Watch the full video</a>
+      <a class="btn btn--solid" href="https://arxiv.org/abs/2612.23841" data-paper>Paper</a>
+      <a class="btn" href="#video">Video</a>
       <a class="btn" href="#cite">Cite</a>
     </p>
   </div>
@@ -435,6 +439,25 @@
 </header>
 
 <main id="main">
+
+  <!-- ============================ Setup ============================ -->
+  <section class="act wrap" id="setup" aria-labelledby="setup-h">
+    <div class="act-head">
+      <h2 class="statement" id="setup-h">Sixteen on/off contact sensors</h2>
+      <div class="prose">
+        <p>A LEAP Hand on a Franka Panda arm, seen by one RealSense D435i camera. Sixteen FSR sensors, three on each finger and four on the palm, report only touching or not touching. The Allegro Hand carries the same layout.</p>
+      </div>
+    </div>
+    <figure class="sheet sheet--setup">
+      <a class="sheet-paper" href="static/images/fig4_setup.webp?v=1" target="_blank" rel="noopener" title="Open the figure at full size">
+        <picture>
+          <source media="(max-width: 640px)" srcset="static/images/fig4_setup.webp?v=1" width="1413" height="1734">
+          <img src="static/images/fig4_setup_wide.webp?v=1" width="2400" height="738" loading="lazy" alt="The experimental setup. (a) A Franka Panda arm with a LEAP Hand and an Intel RealSense D435i camera, with a mustard bottle as the target object. One binary FSR sensor is shown enlarged. (b) The LEAP Hand with its 16 FSR sensors circled, three on each finger and four on the palm. (c) The Allegro Hand with the same sensor layout.">
+        </picture>
+      </a>
+      <figcaption class="caption">The setup, Fig. 4 of the paper. (a) The tabletop system. (b) The LEAP Hand and (c) the Allegro Hand, with the 16 sensors circled in orange.</figcaption>
+    </figure>
+  </section>
 
   <!-- ============================ The idea ============================ -->
   <section class="act wrap" id="idea" aria-labelledby="idea-h">
