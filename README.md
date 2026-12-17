@@ -11,6 +11,7 @@ index.html          the page: markup, styles and scripts in one file
 static/videos/      clips cut from the supplementary video, and the full video
 static/images/      poster frames, the framework figure, favicon, link preview
 static/fonts/       Source Serif 4 and Inter (SIL Open Font License, licences included)
+.nojekyll           tells GitHub Pages to serve the files as they are
 ```
 
 ## Optional
